@@ -1407,3 +1407,100 @@ transport control, and input limits. For the AI fork, CAIE should remain a
 deterministic barrier that can force `ABSTAIN`, not an LLM opinion.
 
 ---
+
+---
+
+## B-245 — vigia_patch_valkyrie.py:507: fallback branch with a syntactically broken expression
+
+| Field | Value |
+|-------|-------|
+| **Status** | OPEN |
+| **Severity** | P3 — historical migration script (P0C), not in the verdict path; would raise if re-run and reaching that branch |
+| **File** | `scripts/vigia_patch_valkyrie.py` |
+| **Line** | 507 |
+| **Detected in** | Session 2026-11-26, closing the `fracture-frontend` reconnaissance |
+
+### Description
+
+In the "last resort" branch of `patch_p0c` (line-based search when AST
+parsing fails to find the `IRPhase.EXFILTRATION` node):
+
+```python
+if ("IRPhase.EXFILTRATION" in stripped
+        and stripped.endswith((":", ": [",[c for c in ":["])[-1])):
+```
+
+`(":", ": [", [c for c in ":["])[-1]` is a 3-element tuple indexed at `[-1]`,
+returning the whole third element: the list `[':', '[']` (not a string or a
+tuple of strings). `str.endswith()` requires `str` or `tuple[str, ...]` —
+passing it a `list` raises `TypeError` at runtime. Never exercised: `patch_p0c`
+already migrated the file it targets (`vigia/inference/abductive_intent_engine.py`,
+see B-244) through the primary AST path, without falling into this branch.
+
+### Pending decision
+
+Is it worth fixing the expression (would be `.endswith((":", ": ["))`,
+dropping the spurious list) in an already-applied patch script not expected
+to run again against the same file? Decide whether `scripts/patches/` should
+be treated as immutable history (like `BUGS_HISTORICO.md`) or remains live
+tooling that must stay executable.
+
+---
+
+## B-246 — vigia_planner.py: public dict `SIGNAL_TO_ATTACK` is a partial, dead copy of `_SIGNAL_TO_ATTACK`
+
+| Field | Value |
+|-------|-------|
+| **Status** | OPEN |
+| **Severity** | P3 — technical debt, no consumer, no current functional impact |
+| **File** | `vigia/tools/vigia_planner.py` |
+| **Lines** | 1050 (`_SIGNAL_TO_ATTACK`, private, used at line 1122), 1285 (`SIGNAL_TO_ATTACK`, public) |
+| **Detected in** | Session 2026-11-26, closing the `fracture-frontend` reconnaissance |
+
+### Description
+
+`_SIGNAL_TO_ATTACK` (private) maps ~15+ signals to MITRE techniques and is
+the only one used in the module (`vigia_planner.py:1122`). `SIGNAL_TO_ATTACK`
+(public, no underscore) is an 8-entry subset, textually stale relative to the
+private one. `grep -rn "\bSIGNAL_TO_ATTACK\b"` across the whole repo finds no
+other consumer — it is dead code.
+
+### Risk
+
+If something eventually imports `SIGNAL_TO_ATTACK` expecting parity with
+`_SIGNAL_TO_ATTACK` (the public name suggests an intentional API), it will
+silently get an incomplete mapping.
+
+### Pending decision
+
+Delete `SIGNAL_TO_ATTACK` (verified dead code), or if there is a reason to
+keep a reduced public version, document it explicitly and add a test that
+fails if the two tables diverge beyond what's declared.
+
+---
+
+## B-247 — metabolic_profiler.py: `integrate_metabolic_profiler()` is a bodyless stub; the tool was never wired into the pipeline
+
+| Field | Value |
+|-------|-------|
+| **Status** | OPEN |
+| **Severity** | P3 — self-documented integration gap, not a silent bug |
+| **File** | `vigia/tools/metabolic_profiler.py` |
+| **Line** | 672–697 |
+| **Detected in** | Session 2026-11-26, closing the `fracture-frontend` reconnaissance |
+
+### Description
+
+`integrate_metabolic_profiler()`'s body is a docstring with instructions
+("Add to `vigia/core/signal_router.py`: ...") followed by `pass`. It wires
+nothing — it is documentation of a pending integration, not code that fails
+silently. Also confirmed: `parse_time_ns` measures real wall-clock time, so
+the "metabolic signature" is not reproducible across runs/machines if ever
+wired as-is.
+
+### Pending decision
+
+Prioritize wiring `MetabolicProfiler` into the signal pipeline (and first
+resolve that `parse_time_ns` cannot enter the deterministic decision path —
+see CLAUDE.md §5.2, no-float/no-nondeterministic-timing), or drop the tool.
+Until decided, do not expose this tool in any frontend as if it were active.

@@ -390,7 +390,12 @@ HYPOTHESIS_TO_MITRE: Dict[str, List[MITRETechnique]] = {
     ],
     
     # EXFILTRATION
-    "H_EX_001": [  # bulk_data_exfiltration
+    # B-244: renamed from H_EX_001 — that ID collided with command_line_abuse
+    # (EXECUTION) in this dict literal, silently shadowing it. Matches the
+    # H_XF_001 scheme already applied elsewhere (P0C migration in
+    # scripts/vigia_patch_valkyrie.py) to abductive_intent_engine.py and
+    # vigia_mitigation_planner.py, which this file had missed.
+    "H_XF_001": [  # bulk_data_exfiltration
         MITRETechnique(
             technique_id="T1030",
             technique_name="Data Transfer Size Limits",
@@ -492,7 +497,7 @@ INTENT_CLUSTERS: Dict[str, IntentCluster] = {
             "H_CO_001",  # Data staging
             "H_CO_002",  # Screen + clipboard
             "H_CO_003",  # Audio surveillance
-            "H_EX_001",  # Bulk exfiltration
+            "H_XF_001",  # Bulk exfiltration (B-244: renamed, see HYPOTHESIS_TO_MITRE)
         ],
         description="Atacante recolecta información sensible para robar. Acceso a credenciales, data.",
         attacker_rationale="Quiero sacar información de aquí sin que se den cuenta.",

@@ -1695,3 +1695,102 @@ Para el fork AI, CAIE debe seguir siendo una barrera determinista capaz de
 forzar `ABSTAIN`, no una opinión LLM.
 
 ---
+
+---
+
+## B-245 — vigia_patch_valkyrie.py:507: rama de fallback con expresión sintácticamente rota
+
+| Campo | Valor |
+|-------|-------|
+| **Estado** | ABIERTO |
+| **Severidad** | P3 — script de migración histórico (P0C), no en el camino de veredicto; rompería si se re-ejecuta y cae en esa rama |
+| **Archivo** | `scripts/vigia_patch_valkyrie.py` |
+| **Línea** | 507 |
+| **Detectado en** | Sesión 2026-11-26, cierre del reconocimiento de `fracture-frontend` |
+
+### Descripción
+
+En la rama de "último recurso" de `patch_p0c` (búsqueda por líneas cuando el
+parseo AST no encuentra el nodo de `IRPhase.EXFILTRATION`):
+
+```python
+if ("IRPhase.EXFILTRATION" in stripped
+        and stripped.endswith((":", ": [",[c for c in ":["])[-1])):
+```
+
+`(":", ": [", [c for c in ":["])[-1]` es una tupla de 3 elementos indexada en
+`[-1]`, que devuelve el tercer elemento completo: la lista `[':', '[']` (no
+un string ni una tupla de strings). `str.endswith()` exige `str` o
+`tuple[str, ...]` — pasarle una `list` levanta `TypeError` en tiempo de
+ejecución. Nunca se ejecutó: `patch_p0c` ya migró el archivo que modificaba
+(`vigia/inference/abductive_intent_engine.py`, ver B-244) por la vía AST
+principal, sin caer en este fallback.
+
+### Decisión pendiente
+
+¿Vale la pena arreglar la expresión (sería `.endswith((":", ": ["))`, sin la
+lista espuria) en un script de parche ya aplicado y que no se espera volver a
+correr contra el mismo archivo? Evaluar si `scripts/patches/` en general
+debería tratarse como historial inmutable (como `BUGS_HISTORICO.md`) o si
+sigue siendo tooling vivo que debe mantenerse ejecutable.
+
+---
+
+## B-246 — vigia_planner.py: dict público `SIGNAL_TO_ATTACK` es copia parcial y muerta de `_SIGNAL_TO_ATTACK`
+
+| Campo | Valor |
+|-------|-------|
+| **Estado** | ABIERTO |
+| **Severidad** | P3 — deuda técnica, sin consumidor, sin impacto funcional actual |
+| **Archivo** | `vigia/tools/vigia_planner.py` |
+| **Líneas** | 1050 (`_SIGNAL_TO_ATTACK`, privado, en uso en línea 1122), 1285 (`SIGNAL_TO_ATTACK`, público) |
+| **Detectado en** | Sesión 2026-11-26, cierre del reconocimiento de `fracture-frontend` |
+
+### Descripción
+
+`_SIGNAL_TO_ATTACK` (privado) mapea ~15+ señales a técnicas MITRE y es el
+único usado en el módulo (`vigia_planner.py:1122`). `SIGNAL_TO_ATTACK`
+(público, sin guion bajo) es un subconjunto de 8 entradas, textualmente
+desactualizado respecto al privado. `grep -rn "\bSIGNAL_TO_ATTACK\b"` en todo
+el repo no encuentra ningún otro consumidor — es código muerto.
+
+### Riesgo
+
+Si en el futuro algo importa `SIGNAL_TO_ATTACK` esperando paridad con
+`_SIGNAL_TO_ATTACK` (nombre público sugiere API intencional), va a recibir un
+mapeo incompleto sin ningún aviso.
+
+### Decisión pendiente
+
+Borrar `SIGNAL_TO_ATTACK` (es dead code verificado), o si hay una razón para
+mantener una versión pública reducida, documentarla explícitamente y agregar
+un test que falle si las dos tablas divergen más allá de lo declarado.
+
+---
+
+## B-247 — metabolic_profiler.py: `integrate_metabolic_profiler()` es un stub sin cuerpo, la herramienta nunca quedó conectada al pipeline
+
+| Campo | Valor |
+|-------|-------|
+| **Estado** | ABIERTO |
+| **Severidad** | P3 — gap de integración autodocumentado, no un bug silencioso |
+| **Archivo** | `vigia/tools/metabolic_profiler.py` |
+| **Línea** | 672–697 |
+| **Detectado en** | Sesión 2026-11-26, cierre del reconocimiento de `fracture-frontend` |
+
+### Descripción
+
+`integrate_metabolic_profiler()` tiene como cuerpo un docstring con
+instrucciones ("Agregar a `vigia/core/signal_router.py`: ...") seguido de
+`pass`. No conecta nada — es documentación de una integración pendiente, no
+código que falle silenciosamente. Confirmado además: `parse_time_ns` mide
+wall-clock real, así que el "metabolic signature" no es reproducible entre
+corridas/máquinas si alguna vez se conecta tal cual.
+
+### Decisión pendiente
+
+¿Se prioriza conectar `MetabolicProfiler` al pipeline de señales (y antes,
+resolver que `parse_time_ns` no puede entrar al camino determinista de
+decisión — ver §5.2 de CLAUDE.md, no-float/no-timing-no-determinista), o se
+descarta la herramienta? Mientras no se decida, no exponer esta herramienta
+en ningún frontend como si estuviera activa.

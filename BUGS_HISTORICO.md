@@ -11844,3 +11844,57 @@ para que la decisión acoplada no derive en silencio) y
 `tests/test_b224_self_correction_docs_are_honest.py` (13 tests: el riesgo se
 invirtió de sobre-afirmar a sub-afirmar obsoleto, y ahora se guardan las dos
 direcciones). Suite completa: 2138 passed, 0 failed.
+
+---
+
+## B-244 — mitre_clustering.py: colisión de clave "H_EX_001" nunca migrada por el parche P0C — RESUELTO
+
+| Campo | Valor |
+|-------|-------|
+| **Estado** | RESUELTO |
+| **Severidad** | P2 — mapeo hipótesis→técnica MITRE incorrecto para una hipótesis documentada, sin consumidor en producción hoy |
+| **Archivo** | `vigia/tools/mitre_clustering.py` |
+| **Líneas** | 134, 393 (antes del fix), 495 |
+| **Detectado en** | Sesión 2026-11-26, durante el cierre del reconocimiento de `fracture-frontend` (lectura línea por línea de `vigia/tools/`) |
+
+### Descripción
+
+`HYPOTHESIS_TO_MITRE` (dict literal, línea 67) tenía la clave `"H_EX_001"`
+definida dos veces: línea 134 para `command_line_abuse` (fase EXECUTION,
+T1059) y línea 393 para `bulk_data_exfiltration` (fase EXFILTRATION, T1030 +
+T1020). En un dict literal de Python la segunda ocurrencia pisa
+silenciosamente a la primera — `HYPOTHESIS_TO_MITRE["H_EX_001"]` resolvía
+solamente a `bulk_data_exfiltration`, y el mapeo de `command_line_abuse` a
+T1059 era inalcanzable por esa clave. `INTENT_CLUSTERS["EXFILTRATION"]` (línea
+495) también referenciaba `"H_EX_001"` para la hipótesis de exfiltración.
+
+Esta misma colisión ya había sido identificada y corregida en otros dos
+lugares del código mediante el parche histórico **P0C**
+(`scripts/vigia_patch_valkyrie.py`, `scripts/vigia_mass_refactor.py`):
+`vigia/inference/abductive_intent_engine.py` y
+`vigia/action/vigia_mitigation_planner.py` ya usan `H_XF_001` para
+`bulk_data_exfiltration` y `H_EX_001` exclusivamente para
+`command_line_abuse`. `vigia/tools/mitre_clustering.py` quedó fuera del
+alcance de ese parche y nunca se migró.
+
+**Impacto real verificado:** no se encontró ningún consumidor en producción
+de `HYPOTHESIS_TO_MITRE` fuera del propio módulo — solo
+`tests/vigia_ci_validate.py` hace un grep estático de texto sobre el archivo
+(no ejercita el lookup). El defecto estaba dormido, no corrompiendo veredictos
+en vivo, pero era real y hubiera producido mapeos MITRE equivocados en cuanto
+alguien conectara `MITREClusterer` a un pipeline real con hipótesis
+`H_XF_001`.
+
+### Fix aplicado
+
+Renombrada la clave de línea 393 (y la referencia de línea 495) de
+`"H_EX_001"` a `"H_XF_001"`, igualando el esquema ya vigente en
+`abductive_intent_engine.py` y `vigia_mitigation_planner.py`. Aplicado
+idéntico en `fracture` y `fracture-comercial` (motor compartido).
+
+### Regresión
+
+`tests/test_b244_mitre_hypothesis_id_collision.py` (4 tests): sin claves
+duplicadas en el dict literal (chequeo AST), `H_EX_001` resuelve solo a
+T1059, `H_XF_001` resuelve a T1030+T1020, y el cluster EXFILTRATION referencia
+`H_XF_001` y no `H_EX_001`. Los 4 pasan en ambos repos.
