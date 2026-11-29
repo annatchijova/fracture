@@ -22,7 +22,7 @@
         "day_of_week": "sunday",
         "process_creation_time": "2026-04-30T14:35:00Z",
         "acquisition_hash": "sha256:a3f1b2c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2",
-        "examiner_id": "SANS_HACKATHON_2026",
+        "examiner_id": "SANS_project-sprint_2026",
         "acquisition_tool": "vigia_canonical_corpus_v2",
         "write_blocker_used": true,
         "acquisition_timestamp": "2026-07-06T00:00:00Z"
@@ -48,7 +48,7 @@
         "sigma_deviation": 6.2,
         "baseline_type": "circadian",
         "acquisition_hash": "sha256:a3f1b2c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2",
-        "examiner_id": "SANS_HACKATHON_2026",
+        "examiner_id": "SANS_project-sprint_2026",
         "acquisition_tool": "vigia_canonical_corpus_v2",
         "write_blocker_used": true,
         "acquisition_timestamp": "2026-07-06T00:00:00Z"
@@ -73,7 +73,7 @@
         "operation": "read+write",
         "network_log_time": "2026-04-30T14:40:00Z",
         "acquisition_hash": "sha256:a3f1b2c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2",
-        "examiner_id": "SANS_HACKATHON_2026",
+        "examiner_id": "SANS_project-sprint_2026",
         "acquisition_tool": "vigia_canonical_corpus_v2",
         "write_blocker_used": true,
         "acquisition_timestamp": "2026-07-06T00:00:00Z"
@@ -97,7 +97,7 @@
         "temp_write": "\\Temp\\upload.tmp",
         "temp_size": 524288000,
         "acquisition_hash": "sha256:a3f1b2c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2",
-        "examiner_id": "SANS_HACKATHON_2026",
+        "examiner_id": "SANS_project-sprint_2026",
         "acquisition_tool": "vigia_canonical_corpus_v2",
         "write_blocker_used": true,
         "acquisition_timestamp": "2026-07-06T00:00:00Z"

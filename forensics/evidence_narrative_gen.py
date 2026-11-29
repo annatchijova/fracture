@@ -33,7 +33,7 @@ Uso:
   python3 evidence_narrative_gen.py bundle.json --lang en  # inglés
 
 ─────────────────────────────────────────────────────────────────────────────
-VIGÍA SANS FIND EVIL Hackathon 2026
+VIGÍA SANS FIND EVIL project-sprint 2026
 ─────────────────────────────────────────────────────────────────────────────
 """
 from __future__ import annotations

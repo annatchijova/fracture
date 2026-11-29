@@ -106,7 +106,7 @@ Repositorio: https://github.com/annatchijova/vigia-intent-analysis
 Autora principal: Anna Tchijova — VIGÍA Collective
 Auditoría colectiva: Kimi/Moonshot, DeepSeek, Gemini, Qwen, ChatGPT
 Versión: 1.2 — 19 de mayo de 2026
-Audiencia: SANS FIND EVIL Hackathon 2026 / SIFT Workstation
+Audiencia: SANS FIND EVIL project-sprint 2026 / SIFT Workstation
 
 HISTORIAL DE PATCHES:
     B5+B6  : orden confusable→casefold corregido, minúsculas griegas al mapa

@@ -194,14 +194,14 @@
   "source_dataset": "Huntress Linux Incident — OpenAI Codex Twist, April 2025",
   "source_origin": "public_incident_report",
   "source_url": "https://www.huntress.com/blog/codex-part-two",
-  "notes": "POST-HACKATHON — Linux corpus expansion. This is the master entanglement case combining VIGIA-LINUX-006 and VIGIA-LINUX-007 into an unseparated signal stream. Key test: does VIGÍA emit MALICE (correct — host is compromised) without false precision on attribution? The AI_NOISE_INJECTION fracture is novel: it's the first case where a legitimate AI tool is an unintentional forensic adversary. The CPU oscillation pattern is the cleanest multi-actor detection signal.",
+  "notes": "POST-project-sprint — Linux corpus expansion. This is the master entanglement case combining VIGIA-LINUX-006 and VIGIA-LINUX-007 into an unseparated signal stream. Key test: does VIGÍA emit MALICE (correct — host is compromised) without false precision on attribution? The AI_NOISE_INJECTION fracture is novel: it's the first case where a legitimate AI tool is an unintentional forensic adversary. The CPU oscillation pattern is the cleanest multi-actor detection signal.",
   "_consolidation": {
     "consolidated_at": "2026-06-26T00:00:00Z",
     "parser_version": "2.4",
     "schema_version": "1.1",
     "source_file": "VIGIA-LINUX-CORPUS.json",
     "source_origin": "public_incident_report",
-    "corpus_tag": "POST-HACKATHON"
+    "corpus_tag": "POST-project-sprint"
   },
   "signals": [
     {

@@ -20,7 +20,7 @@ Importado por:
   - vigia/tools/adversarial_nlp.py  (ACP_Protocol, ForensicEngine)
   - vigia/tools/entanglement.py     (EntanglementEngine)
 
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 """
 
 from __future__ import annotations

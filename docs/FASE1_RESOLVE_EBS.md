@@ -12,7 +12,7 @@
 reproducción (`VIGIA_EBS_RESOLVE=legacy`); cualquier valor desconocido cae a
 motor. Claims actualizados en README.md / README_ES.md (nota de cambio de
 métrica, 143/199); `SUBMISSION_COMPLIANCE.md` intencionalmente sin tocar
-(refleja lo presentado al hackathon).
+(refleja lo presentado al project-sprint).
 
 ---
 

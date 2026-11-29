@@ -30,7 +30,7 @@ Salida:
   - EXIT 0 — éxito / EXIT 1 — error crítico
 
 ─────────────────────────────────────────────────────────────────────────────
-VIGÍA SANS FIND EVIL Hackathon 2026
+VIGÍA SANS FIND EVIL project-sprint 2026
 ─────────────────────────────────────────────────────────────────────────────
 """
 from __future__ import annotations

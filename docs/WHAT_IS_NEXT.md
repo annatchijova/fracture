@@ -1,10 +1,10 @@
 # WHAT_IS_NEXT.md — Estado real del proyecto y qué sigue
 
-> **Actualizado: 2026-07-07.** El hackathon SANS FIND EVIL 2026 está cerrado;
-> todo lo listado acá es track POST HACKATHON. Este documento reemplaza la
+> **Actualizado: 2026-07-07.** El project-sprint SANS FIND EVIL 2026 está cerrado;
+> todo lo listado acá es track POST project-sprint. Este documento reemplaza la
 > versión anterior (que era solo el track teórico Magnani/Aliseda/Nishida —
 > ahora §4, con sus claims corregidos: `resolve()` ya no está "ausente").
-> ~~Todo commit derivado de este documento se etiqueta `POST HACKATHON`.~~
+> ~~Todo commit derivado de este documento se etiqueta `POST project-sprint`.~~
 > **(Regla retirada el 2026-08-15 — ver `docs/ENGINEERING_DISCIPLINE.md` §0:
 > los commits nuevos NO llevan prefijo fijo; los históricos lo conservan.)**
 

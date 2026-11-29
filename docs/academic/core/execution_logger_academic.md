@@ -3,7 +3,7 @@
 **Module Designation:** `vigia/core/execution_logger.py`  
 **Version:** 2.3  
 **Authors:** Kimi (template), Claude (integration), Colectivo VIGÍA  
-**Classification:** Mandatory Deliverable — SANS Find Evil! Hackathon 2026 Agent Execution Log  
+**Classification:** Mandatory Deliverable — SANS Find Evil! project-sprint 2026 Agent Execution Log
 
 ### Module Purpose and Forensic Context
 
@@ -72,7 +72,7 @@ The field names `peirce_layer`, `intent_hypothesis`, and `devil_advocate` derive
 
 ### Inter-Module Dependencies and Compliance Standards
 
-The execution logger operates in concert with several peer components. It receives abductive strata from `vigia/core/abduction_engine.py`, epistemic verdict fragments from `vigia/core/epistemic_validator.py`, contrarian analyses from `vigia/core/devils_advocate.py`, and artifact provenance records from `vigia/core/artifact_extractor.py`. Cross-module integrity is further reinforced by `vigia/core/hash_chain_integrity.py`, which may anchor the execution log’s terminal state to a Merkle tree or an external timestamp authority. Collectively, this ecosystem satisfies the SANS Find Evil! Hackathon 2026 mandatory deliverable requirements for Agent Execution Logs, establishing a forensically sound, deterministic, and internationally standardized evidentiary pipeline.
+The execution logger operates in concert with several peer components. It receives abductive strata from `vigia/core/abduction_engine.py`, epistemic verdict fragments from `vigia/core/epistemic_validator.py`, contrarian analyses from `vigia/core/devils_advocate.py`, and artifact provenance records from `vigia/core/artifact_extractor.py`. Cross-module integrity is further reinforced by `vigia/core/hash_chain_integrity.py`, which may anchor the execution log’s terminal state to a Merkle tree or an external timestamp authority. Collectively, this ecosystem satisfies the SANS Find Evil! project-sprint 2026 mandatory deliverable requirements for Agent Execution Logs, establishing a forensically sound, deterministic, and internationally standardized evidentiary pipeline.
 
 ---
 
@@ -81,7 +81,7 @@ The execution logger operates in concert with several peer components. It receiv
 **Designación del Módulo:** `vigia/core/execution_logger.py`  
 **Versión:** 2.3  
 **Autores:** Kimi (plantilla), Claude (integración), Colectivo VIGÍA  
-**Clasificación:** Entregable Obligatorio — SANS Find Evil! Hackathon 2026 Agent Execution Log  
+**Clasificación:** Entregable Obligatorio — SANS Find Evil! project-sprint 2026 Agent Execution Log
 
 ### Propósito del Módulo y Contexto Forense
 
@@ -150,7 +150,7 @@ La terminología empleada —`peirce_layer`, `intent_hypothesis` y `devil_advoca
 
 ### Dependencias Intermódulo y Estándares de Cumplimiento
 
-El módulo opera en concierto con diversos componentes pares. Recibe estratos abductivos de `vigia/core/abduction_engine.py`, fragmentos de veredicto epistémico de `vigia/core/epistemic_validator.py`, análisis contrarios de `vigia/core/devils_advocate.py`, y registros de procedencia de artefactos de `vigia/core/artifact_extractor.py`. La integridad transmódulo se refuerza mediante `vigia/core/hash_chain_integrity.py`, que puede anclar el estado del registro de ejecución a un árbol de Merkle o a una autoridad de sellado temporal externa. En conjunto, este ecosistema satisface los requisitos de entregable obligatorio del SANS Find Evil! Hackathon 2026 para Agent Execution Logs, estableciendo una canalización evidencial forense sólida, determinística e internacionalmente estandarizada.
+El módulo opera en concierto con diversos componentes pares. Recibe estratos abductivos de `vigia/core/abduction_engine.py`, fragmentos de veredicto epistémico de `vigia/core/epistemic_validator.py`, análisis contrarios de `vigia/core/devils_advocate.py`, y registros de procedencia de artefactos de `vigia/core/artifact_extractor.py`. La integridad transmódulo se refuerza mediante `vigia/core/hash_chain_integrity.py`, que puede anclar el estado del registro de ejecución a un árbol de Merkle o a una autoridad de sellado temporal externa. En conjunto, este ecosistema satisface los requisitos de entregable obligatorio del SANS Find Evil! project-sprint 2026 para Agent Execution Logs, estableciendo una canalización evidencial forense sólida, determinística e internacionalmente estandarizada.
 
 ---
 
@@ -159,7 +159,7 @@ El módulo opera en concierto con diversos componentes pares. Recibe estratos ab
 **Наименование модуля:** `vigia/core/execution_logger.py`  
 **Версия:** 2.3  
 **Авторы:** Kimi (шаблон), Claude (интеграция), Colectivo VIGÍA  
-**Классификация:** Обязательный артефакт — SANS Find Evil! Hackathon 2026 Agent Execution Log  
+**Классификация:** Обязательный артефакт — SANS Find Evil! project-sprint 2026 Agent Execution Log
 
 ### Назначение модуля и криминалистический контекст
 
@@ -237,7 +237,7 @@ $$F = \bigoplus_{i=0}^{n-1} \Bigl(\mathcal{S}(e_i) \oplus \texttt{0x0A}\Bigr)$$
 **模块名称：** `vigia/core/execution_logger.py`  
 **版本：** 2.3  
 **作者：** Kimi（模板）、Claude（集成）、Colectivo VIGÍA  
-**分类：** 强制交付件 —— SANS Find Evil! Hackathon 2026 Agent Execution Log  
+**分类：** 强制交付件 —— SANS Find Evil! project-sprint 2026 Agent Execution Log
 
 ### 模块目的与取证背景
 
@@ -306,4 +306,4 @@ $$F = \bigoplus_{i=0}^{n-1} \Bigl(\mathcal{S}(e_i) \oplus \texttt{0x0A}\Bigr)$$
 
 ### 跨模块依赖与合规标准
 
-本模块与若干同级组件协同运作。它从 `vigia/core/abduction_engine.py` 接收溯因层级，从 `vigia/core/epistemic_validator.py` 获取认知裁决片段，从 `vigia/core/devils_advocate.py` 获得对立分析，并从 `vigia/core/artifact_extractor.py` 接收取证工件来源记录。跨模块完整性进一步由 `vigia/core/hash_chain_integrity.py` 强化，后者可将执行日志状态锚定于默克尔树（Merkle tree）或外部时间戳机构。整体而言，该生态系统满足 SANS Find Evil! Hackathon 2026 对代理执行日志（Agent Execution Logs）的强制交付要求，构建了一条符合法庭科学规范、确定性且国际化的证据流水线。
+本模块与若干同级组件协同运作。它从 `vigia/core/abduction_engine.py` 接收溯因层级，从 `vigia/core/epistemic_validator.py` 获取认知裁决片段，从 `vigia/core/devils_advocate.py` 获得对立分析，并从 `vigia/core/artifact_extractor.py` 接收取证工件来源记录。跨模块完整性进一步由 `vigia/core/hash_chain_integrity.py` 强化，后者可将执行日志状态锚定于默克尔树（Merkle tree）或外部时间戳机构。整体而言，该生态系统满足 SANS Find Evil! project-sprint 2026 对代理执行日志（Agent Execution Logs）的强制交付要求，构建了一条符合法庭科学规范、确定性且国际化的证据流水线。

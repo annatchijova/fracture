@@ -10,7 +10,7 @@ Generated: 2026-05-20T14:56:47.862439+00:00
 ## ENGLISH
 
 ### What Is This Module?
-`vigia_scorer.py` is a deterministic forensic scoring submodule of the VIGÍA suite. It evaluates digital artifact intentionality through strict rule-based logic, yielding reproducible metrics for incident response. Developed for the SANS FIND EVIL Hackathon 2026, it is a candidate for integration into the SANS SIFT Workstation. All scoring uses exact integer arithmetic; no probabilistic thresholds are applied. Licensed under the Apache License, Version 2.0.
+`vigia_scorer.py` is a deterministic forensic scoring submodule of the VIGÍA suite. It evaluates digital artifact intentionality through strict rule-based logic, yielding reproducible metrics for incident response. Developed for the SANS FIND EVIL project-sprint 2026, it is a candidate for integration into the SANS SIFT Workstation. All scoring uses exact integer arithmetic; no probabilistic thresholds are applied. Licensed under the Apache License, Version 2.0.
 
 ### Key Concepts
 
@@ -29,11 +29,11 @@ Generated: 2026-05-20T14:56:47.862439+00:00
 1. **Deterministic Scoring** — A scoring system producing identical results for identical inputs through exact integer computation.
 2. **Digital Artifact** — Any file, log entry, or system trace with investigative value.
 3. **Forensic Intentionality** — The inferred property of deliberate, purposeful action encoded in a digital artifact.
-4. **Hackathon Prototype** — A functional system developed within a competitive coding event; this module was built for SANS FIND EVIL 2026.
+4. **project-sprint Prototype** — A functional system developed within a competitive coding event; this module was built for SANS FIND EVIL 2026.
 5. **Incident Response** — The structured process of detecting, analyzing, and containing security incidents.
 6. **Reproducible Metric** — A quantitative result that any analyst with the same input data will independently compute to be identical.
 7. **Rule-Based Logic** — Decision procedures governed by explicit, human-readable conditions rather than statistical models.
-8. **SANS FIND EVIL** — The 2026 forensic hackathon event for which this module was developed.
+8. **SANS FIND EVIL** — The 2026 forensic project-sprint event for which this module was developed.
 9. **SIFT Workstation** — The SANS-recognized Linux distribution for digital forensic investigations.
 10. **VIGÍA Suite** — The integrated platform for forensic intentionality analysis of which this scorer is a component.
 
@@ -44,7 +44,7 @@ Generated: 2026-05-20T14:56:47.862439+00:00
 ## ESPAÑOL
 
 ### ¿Qué es este módulo?
-`vigia_scorer.py` es un submódulo forense de puntuación determinista del conjunto VIGÍA. Evalúa la intencionalidad de artefactos digitales mediante lógica estricta basada en reglas, produciendo métricas reproducibles para respuesta a incidentes. Desarrollado para el SANS FIND EVIL Hackathon 2026, es candidato a integrarse en SANS SIFT Workstation. Toda la puntuación usa aritmética entera exacta; no se aplican umbrales probabilísticos. Apache License, Version 2.0.
+`vigia_scorer.py` es un submódulo forense de puntuación determinista del conjunto VIGÍA. Evalúa la intencionalidad de artefactos digitales mediante lógica estricta basada en reglas, produciendo métricas reproducibles para respuesta a incidentes. Desarrollado para el SANS FIND EVIL project-sprint 2026, es candidato a integrarse en SANS SIFT Workstation. Toda la puntuación usa aritmética entera exacta; no se aplican umbrales probabilísticos. Apache License, Version 2.0.
 
 ### Conceptos clave
 
@@ -63,11 +63,11 @@ Generated: 2026-05-20T14:56:47.862439+00:00
 1. **Puntuación Determinista** — Sistema de puntuación que produce resultados idénticos para entradas idénticas mediante cómputo entero exacto.
 2. **Artefacto Digital** — Cualquier archivo, entrada de registro o traza del sistema con valor investigativo.
 3. **Intencionalidad Forense** — Propiedad inferida de acción deliberada y con propósito codificada en un artefacto digital.
-4. **Prototipo Hackathon** — Sistema funcional desarrollado en un evento competitivo de programación; este módulo se construyó para SANS FIND EVIL 2026.
+4. **Prototipo project-sprint** — Sistema funcional desarrollado en un evento competitivo de programación; este módulo se construyó para SANS FIND EVIL 2026.
 5. **Respuesta a Incidentes** — Proceso estructurado de detección, análisis y contención de incidentes de seguridad.
 6. **Métrica Reproducible** — Resultado cuantitativo que cualquier analista con los mismos datos de entrada calculará de forma independiente como idéntico.
 7. **Lógica Basada en Reglas** — Procedimientos de decisión gobernados por condiciones explícitas y legibles por humanos en lugar de modelos estadísticos.
-8. **SANS FIND EVIL** — El evento hackathon forense 2026 para el que se desarrolló este módulo.
+8. **SANS FIND EVIL** — El evento project-sprint forense 2026 para el que se desarrolló este módulo.
 9. **SIFT Workstation** — Distribución Linux reconocida por SANS para investigaciones forenses digitales.
 10. **Conjunto VIGÍA** — La plataforma integrada de análisis de intencionalidad forense de la que este evaluador es componente.
 

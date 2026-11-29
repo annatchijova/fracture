@@ -557,7 +557,7 @@ A build is **"VIGÍA-compatible P2"** iff:
 
 P2 is **draft** until explicitly frozen.
 
-**Target freeze date:** 2026-06-15 (advisory; aligned with SANS FIND EVIL Hackathon 2026 submission)
+**Target freeze date:** 2026-06-15 (advisory; aligned with SANS FIND EVIL project-sprint 2026 delivery)
 
 **Freeze criteria:**
 

@@ -6,10 +6,10 @@ Generated: 2026-05-20T14:56:47.886081+00:00
 -->
 
 ENGLISH:
-`vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible, integer-based severity rankings. Developed for the SANS FIND EVIL Hackathon 2026 and candidate integration into the SANS SIFT Workstation, it operates under Apache 2.0. The module enables threat-hunting triage without reliance on probabilistic heuristics, ensuring that identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
+`vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible, integer-based severity rankings. Developed for the SANS FIND EVIL project-sprint 2026 and candidate integration into the SANS SIFT Workstation, it operates under Apache 2.0. The module enables threat-hunting triage without reliance on probabilistic heuristics, ensuring that identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
 
 ESPAÑOL:
-`vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones de severidad enteras y reproducibles. Desarrollado para el SANS FIND EVIL Hackathon 2026 y candidato a integrarse en la estación de trabajo SANS SIFT, opera bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan siempre salidas idénticas, propiedad esencial para la admisibilidad judicial y la revisión por pares.
+`vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones de severidad enteras y reproducibles. Desarrollado para el SANS FIND EVIL project-sprint 2026 y candidato a integrarse en la estación de trabajo SANS SIFT, opera bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan siempre salidas idénticas, propiedad esencial para la admisibilidad judicial y la revisión por pares.
 
 РУССКИЙ:
 `vigia_scorer.py` — это детерминированный форензический оценочный модуль комплекса VIGÍA. Он анализирует цифровые артефакты по структурированным критериям интенциональности и выдаёт воспроизводимые целочисленные ранги серьёзности. Разработан для хакатона SANS FIND EVIL 2026 и рассматривается для интеграции в рабочую станцию SANS SIFT; распространяется под лицензией Apache 2.0. Модуль обеспечивает триаж при охоте на угрозы без вероятностных эвристик, гарантируя, что одинаковые входные данные всегда дают одинаковый результат — ключевое свойство для судебного допуска и рецензирования.
@@ -100,19 +100,19 @@ Grand total: 236 + 110 + 95 = 441 words. Under 500. Good.
 
 Double-check: "scientists who do not know Python" — so no Python jargon. I used "module", "engine", "suite". That's okay, generic.
 
-Make sure "SANS FIND EVIL Hackathon 2026" and "SANS SIFT Workstation" and "Apache 2.0" are included as per source.
+Make sure "SANS FIND EVIL project-sprint 2026" and "SANS SIFT Workstation" and "Apache 2.0" are included as per source.
 
 
 Let's refine each text to be tight.
 
 EN:
-`vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. Developed for the SANS FIND EVIL Hackathon 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
+`vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. Developed for the SANS FIND EVIL project-sprint 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
 Word count check:
-"vigia_scorer.py" = 1. is a deterministic forensic scoring engine within the VIGÍA suite. (11) It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. (13) Developed for the SANS FIND EVIL Hackathon 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. (20) The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review. (24)
+"vigia_scorer.py" = 1. is a deterministic forensic scoring engine within the VIGÍA suite. (11) It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. (13) Developed for the SANS FIND EVIL project-sprint 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. (20) The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review. (24)
 Total ~69 words.
 
 ES:
-`vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones enteras reproducibles de severidad. Desarrollado para el SANS FIND EVIL Hackathon 2026 y propuesto para integrarse en la estación de trabajo SANS SIFT, se distribuye bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan salidas idénticas: propiedad esencial para la admisibilidad judicial y la revisión por pares.
+`vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones enteras reproducibles de severidad. Desarrollado para el SANS FIND EVIL project-sprint 2026 y propuesto para integrarse en la estación de trabajo SANS SIFT, se distribuye bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan salidas idénticas: propiedad esencial para la admisibilidad judicial y la revisión por pares.
 Count: ~68 words.
 
 RU:
@@ -228,7 +228,7 @@ Also need to ensure I don't use Python jargon: I used "module", "engine", "suite
 
 One final check on word counts with actual strings.
 
-EN desc: `vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. Developed for the SANS FIND EVIL Hackathon 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
+EN desc: `vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. Developed for the SANS FIND EVIL project-sprint 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
 Let's count:
 1 vigia_scorer.py
 2 is
@@ -261,7 +261,7 @@ Let's count:
 29 SANS
 30 FIND
 31 EVIL
-32 Hackathon
+32 project-sprint
 33 2026
 34 and
 35 proposed
@@ -303,7 +303,7 @@ Let's count:
 71 review.
 71 words.
 
-ES desc: `vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones enteras reproducibles de severidad. Desarrollado para el SANS FIND EVIL Hackathon 2026 y propuesto para integrarse en la estación de trabajo SANS SIFT, se distribuye bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan salidas idénticas: propiedad esencial para la admisibilidad judicial y la revisión por pares.
+ES desc: `vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones enteras reproducibles de severidad. Desarrollado para el SANS FIND EVIL project-sprint 2026 y propuesto para integrarse en la estación de trabajo SANS SIFT, se distribuye bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan salidas idénticas: propiedad esencial para la admisibilidad judicial y la revisión por pares.
 Count:
 1 vigia_scorer.py
 2 es
@@ -337,7 +337,7 @@ Count:
 30 SANS
 31 FIND
 32 EVIL
-33 Hackathon
+33 project-sprint
 34 2026
 35 y
 36 propuesto

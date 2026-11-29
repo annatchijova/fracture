@@ -21,7 +21,7 @@ Exit codes:
     1 — Non-determinism detected (hashes differ between runs)
     2 — Error (file not found, tool failure, etc.)
 
-For SANS hackathon:
+For SANS project-sprint:
     make check-determinism
 """
 

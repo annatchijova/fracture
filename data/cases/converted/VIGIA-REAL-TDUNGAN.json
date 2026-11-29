@@ -9,7 +9,7 @@
   },
   "case_id": "VIGIA-REAL-TDUNGAN",
   "case_name": "Stark Research Labs — Timothy Dungan Insider/APT (2012)",
-  "source_dataset": "SANS FIND EVIL Hackathon 2026 — Rob T. Lee corpus",
+  "source_dataset": "SANS FIND EVIL project-sprint 2026 — Rob T. Lee corpus",
   "source_origin": "public_dataset",
   "source_url": "https://sansorg.egnyte.com/dd/HhH7crTYT4JK/",
   "abstention_risk": "low",

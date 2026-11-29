@@ -9,7 +9,7 @@ Generated: 2026-05-20T14:56:47.853917+00:00
 
 ### What Is This Module?
 
-The `compare_baseline.py` support module executes a deterministic forensic benchmark between the VIGÍA analytical engine and a naive averaging heuristic. Designed for controlled hackathon demonstrations, it evaluates discrete case files—either the full cohort or a single specified instance—and emits a structured output key contrasting VIGÍA's inferential logic with baseline mean-value assumptions. No stochastic sampling is employed; all findings are fully reproducible.
+The `compare_baseline.py` support module executes a deterministic forensic benchmark between the VIGÍA analytical engine and a naive averaging heuristic. Designed for controlled project-sprint demonstrations, it evaluates discrete case files—either the full cohort or a single specified instance—and emits a structured output key contrasting VIGÍA's inferential logic with baseline mean-value assumptions. No stochastic sampling is employed; all findings are fully reproducible.
 
 The module does not perform probabilistic inference. Instead, it applies a rule-based comparative procedure: VIGÍA's output is compared against a fixed mean-value reference using exact integer operations. Every comparison is bitwise deterministic — the same case file always produces the same result on any hardware.
 
@@ -48,7 +48,7 @@ The module does not perform probabilistic inference. Instead, it applies a rule-
 
 ### ¿Qué es este módulo?
 
-El módulo de soporte `compare_baseline.py` ejecuta un benchmark forense determinístico entre el motor analítico VIGÍA y una heurística ingenua de promedios. Diseñado para demostraciones controladas en hackathones, evalúa archivos de caso discretos—toda la cohorte o una instancia específica—y genera una clave de salida estructurada que contrasta la lógica inferencial de VIGÍA con las suposiciones de valor medio del método base. No se emplea muestreo estocástico; todos los hallazgos son totalmente reproducibles.
+El módulo de soporte `compare_baseline.py` ejecuta un benchmark forense determinístico entre el motor analítico VIGÍA y una heurística ingenua de promedios. Diseñado para demostraciones controladas en project-sprintes, evalúa archivos de caso discretos—toda la cohorte o una instancia específica—y genera una clave de salida estructurada que contrasta la lógica inferencial de VIGÍA con las suposiciones de valor medio del método base. No se emplea muestreo estocástico; todos los hallazgos son totalmente reproducibles.
 
 El módulo no realiza inferencia probabilística. En cambio, aplica un procedimiento comparativo basado en reglas: la salida de VIGÍA se compara contra una referencia de valor medio fijo mediante operaciones enteras exactas. Cada comparación es deterministamente idéntica a nivel de bits — el mismo archivo de caso siempre produce el mismo resultado en cualquier hardware.
 

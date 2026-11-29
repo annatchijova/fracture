@@ -476,4 +476,4 @@ TOKEN USAGE (this session):
 *Bundle: cases/VIGIA-OWL-2019-HD1-WINDOWS\_bundle\_claude.json*
 *Pipeline reference: results/agent\_batch/VIGIA-OWL-2019-HD1-WINDOWS-V5\_bundle.json*
 *Repository: github.com/annatchijova/vigia-intent-analysis*
-*License: Apache 2.0 | SANS FIND EVIL Hackathon 2026*
+*License: Apache 2.0 | SANS FIND EVIL project-sprint 2026*

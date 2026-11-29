@@ -416,4 +416,4 @@ VIGIA -- Making deception computationally expensive since 2026.
 it is not forensics. It is divination."
 
 Repository: github.com/annatchijova/vigia-intent-analysis
-License: Apache 2.0 | SANS FIND EVIL Hackathon 2026
+License: Apache 2.0 | SANS FIND EVIL project-sprint 2026

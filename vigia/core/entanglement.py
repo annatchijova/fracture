@@ -25,7 +25,7 @@ MÉTODOS DE DETECCIÓN (4 capas)
 4. SQLite Cross-Linking        — vinculación de documentos aparentemente inconexos
 
 Rob T. Lee Classification: Advanced Adversary Detection (AAD)
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 """
 
 from __future__ import annotations

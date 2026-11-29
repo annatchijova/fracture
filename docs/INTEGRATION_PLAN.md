@@ -1,4 +1,4 @@
-# VIGÍA Integration Plan — SANS Hackathon 2026
+# VIGÍA Integration Plan — SANS project-sprint 2026
 ## Deadline: 15 de junio | Entrega: GitHub Open Source
 
 ---
@@ -357,7 +357,7 @@ Si no → salida estructurada YAML/JSON (determinista puro).
 
 ### Documentación
 - `VIGIA_STORY.md` (bilingual: es/en) — Anna escribe
-- `README_SANS_HACKATHON.md` — Pitch para Rob T. Lee
+- `README_SANS_project-sprint.md` — Pitch para Rob T. Lee
 - Ejemplo completo: caso_002_log_fabrication → PICERL-I → Intención
 
 ### Verificación
@@ -379,7 +379,7 @@ Kimi propone:
 8. ❌ **Peircean Chain of Custody** → Estructura teórica, sin código nuevo
 
 **Prioridades REALES**: 1, 3, 4, 6, 5 (en ese orden)
-**Posdata**: 7 y 8 son post-hackathon.
+**Posdata**: 7 y 8 son post-project-sprint.
 
 ---
 

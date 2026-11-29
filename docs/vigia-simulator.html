@@ -435,7 +435,7 @@ function Seal({
   useEffect(() => {
     reduced.current = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let timer;
-    sealHash(`${caseId}|${verdict}|VIGIA-POST-HACKATHON`).then(h => {
+    sealHash(`${caseId}|${verdict}|VIGIA-POST-project-sprint`).then(h => {
       setHash(h);
       if (reduced.current) {
         setShown(h.length);
@@ -706,7 +706,7 @@ function App() {
         letterSpacing: 4,
         marginBottom: 10
       }
-    }, "FORENSIC INTENTIONALITY ENGINE · POST-HACKATHON"), /*#__PURE__*/React.createElement("h1", {
+    }, "FORENSIC INTENTIONALITY ENGINE · POST-project-sprint"), /*#__PURE__*/React.createElement("h1", {
       style: {
         margin: 0,
         fontSize: 40,

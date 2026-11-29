@@ -126,7 +126,7 @@ against the hygiene Fuller recommends:
 - An allow-list enforced at the runtime boundary
 - Documented rollback path
 
-This is not a blocker for the current hackathon deliverable, but it is a hardening item for
+This is not a blocker for the current project-sprint deliverable, but it is a hardening item for
 any production deployment or SIFT integration. It should be added to `KNOWN_LIMITATIONS.md`
 if not already tracked.
 
@@ -286,7 +286,7 @@ revisión contra la higiene que recomienda Fuller:
 - Una lista de permitidos aplicada en el límite del runtime
 - Ruta de rollback documentada
 
-Esto no es un bloqueador para el entregable actual del hackathon, pero es un ítem de
+Esto no es un bloqueador para el entregable actual del project-sprint, pero es un ítem de
 hardening para cualquier despliegue en producción o integración con SIFT. Debería agregarse
 a `KNOWN_LIMITATIONS.md` si no está ya trackeado.
 

@@ -25,7 +25,7 @@ Uso:
   python3 vigia_command_center.py --demo      # genera datos sintéticos para demostración
 
 ─────────────────────────────────────────────────────────────────────────────
-VIGÍA SANS FIND EVIL Hackathon 2026
+VIGÍA SANS FIND EVIL project-sprint 2026
 ─────────────────────────────────────────────────────────────────────────────
 """
 from __future__ import annotations

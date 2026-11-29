@@ -672,8 +672,8 @@ Guarda de forma con diagnóstico explícito que nombra los índices malformados.
 | **Archivo** | `vigia/tools/caie.py` |
 | **Función** | `CrossArtifactIncongruenceEngine.evaluate()` |
 | **Líneas originales** | 1754, 1757 (`+=`); 1815–1823 (asignación `=`) |
-| **Commit fix** | ver commit "POST HACKATHON: fix daubert_note UnboundLocalError in CDL path" |
-| **Detectado en** | Sesión post-hackathon 2026-06-23, revisión de coverage gap #2 |
+| **Commit fix** | ver commit "POST project-sprint: fix daubert_note UnboundLocalError in CDL path" |
+| **Detectado en** | Sesión post-project-sprint 2026-06-23, revisión de coverage gap #2 |
 
 ### Descripción
 
@@ -750,7 +750,7 @@ pytest tests/ -k "caie or order_sensitivity or spoofability" -v --no-cov
 | **Función** | `LikelihoodEngine.__init__()` (carga de calibrador) |
 | **Líneas originales** | 101 (`import_module`), 102 (`LRCalibrator(...)`) |
 | **Commit fix** | `4649427` |
-| **Detectado en** | Sesión post-hackathon 2026-06-24 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-24 |
 
 ### Descripción
 
@@ -798,7 +798,7 @@ en likelihood_ratio.py — el archivo ya usaba vigia.core.ebs_v1 internamente.
 | **Función** | `VigiaPipeline.__init__()`, `VigiaPipeline.run()`, `run_vigia()` |
 | **Líneas corregidas** | 110, 207, 218, 464, 466, 479, 485, 487, 1303, 1305, 1332 |
 | **Commit fix** | `43edd73` |
-| **Detectado en** | Sesión post-hackathon 2026-06-24 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-24 |
 
 ### Descripción
 
@@ -842,7 +842,7 @@ pytest tests/ -q --no-cov
 | **Función** | Module-level imports |
 | **Líneas originales** | 29 (`sys.path.insert`), 31–35 (flat imports) |
 | **Commit fix** | `10ced2c` |
-| **Detectado en** | Sesión post-hackathon 2026-06-24 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-24 |
 
 ### Descripción
 
@@ -886,7 +886,7 @@ from vigia.core.lr_calibration import LRCalibrator
 | **Función** | `main()` — corpus glob |
 | **Líneas originales** | 180–186 (glob patterns), 241–247 (output paths) |
 | **Commit fix** | `10ced2c` |
-| **Detectado en** | Sesión post-hackathon 2026-06-24 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-24 |
 
 ### Descripción
 
@@ -931,7 +931,7 @@ Verificación: 78 casos cargados, Brier Score 0.149, modelo guardado en
 | **Función** | `LRCalibrator.load()` |
 | **Línea original** | 455 |
 | **Commit fix** | 1db3360 |
-| **Detectado en** | Sesión post-hackathon 2026-06-24, revisión BUGS_PENDIENTES |
+| **Detectado en** | Sesión post-project-sprint 2026-06-24, revisión BUGS_PENDIENTES |
 
 ### Descripción
 
@@ -992,7 +992,7 @@ vigia_scorer.py` antes de aceptar cualquier cambio al scoring path.
 | **Estado** | RESUELTO — auditoría P0-001, 2026-06-30 |
 | **Severidad** | P2 → CERRADO por decisión de diseño |
 | **Archivos** | `vigia/sift/sift_orchestrator.py`, `vigia/sift/unified_timeline_engine.py` |
-| **Detectado en** | Sesión post-hackathon 2026-06-25 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-25 |
 | **Corregido** | 2026-06-30 |
 
 ### Resolución (auditoría P0-001)
@@ -1020,7 +1020,7 @@ Ver P0-001 y L-040 al final del archivo para detalles completos.
 | **Severidad** | P1 — path activo, no SIFT-only |
 | **Archivo** | `vigia/abduction/vigia_artifact_graph.py` |
 | **Líneas** | 432, 433, 457 |
-| **Detectado en** | Sesión post-hackathon 2026-06-25 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-25 |
 
 ### Descripción
 
@@ -1059,7 +1059,7 @@ positivo de auditoría L-021.
 | **Severidad** | P1 — guard Daubert desaparece en modo optimizado |
 | **Archivo** | `vigia/inference/abductive_reasoner_v2.py` |
 | **Línea** | 143 |
-| **Detectado en** | Sesión post-hackathon 2026-06-25 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-25 |
 
 ### Descripción
 
@@ -1097,7 +1097,7 @@ if isinstance(value, float):
 | **Severidad** | P2 — función de verificación, no path de scoring |
 | **Archivo** | `vigia/tools/caie.py` |
 | **Líneas** | 2239, 2242, 2248 |
-| **Detectado en** | Sesión post-hackathon 2026-06-25 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-25 |
 
 ### Descripción
 
@@ -1121,7 +1121,7 @@ Reemplazar cada `assert condicion, mensaje` por `if not condicion: raise Runtime
 | **Estado** | CERRADO POR DISEÑO — decisión de Anna, Tanda B (2026-07-03) |
 | **Severidad** | P1 — afecta monotonicidad del sistema |
 | **Archivo** | `vigia/tools/caie.py` — `_extract_assertions()` |
-| **Detectado en** | Sesión post-hackathon 2026-06-25, propiedad-testing |
+| **Detectado en** | Sesión post-project-sprint 2026-06-25, propiedad-testing |
 
 ### Descripción
 
@@ -1195,7 +1195,7 @@ ese caso como dato.
 | **Estado** | RESUELTO — commit 41908e4 (reserved IP filter in _extract_assertions) |
 | **Severidad** | P1 — falso positivo garantizado, Daubert-indefendible |
 | **Archivo** | `vigia/tools/caie.py` — `_extract_assertions()` |
-| **Detectado en** | Sesión post-hackathon 2026-06-25, property-testing |
+| **Detectado en** | Sesión post-project-sprint 2026-06-25, property-testing |
 
 ### Descripción
 
@@ -1232,7 +1232,7 @@ Agregar lista de IPs/rangos reservados que no constituyen "conexión saliente":
 | **Estado** | RESUELTO — commit 3607cc7 (PID str().strip(), IP type validation) |
 | **Severidad** | P1 — rompe correlación PID y dispara fractura con IPs malformadas |
 | **Archivo** | `vigia/tools/caie.py` — `_extract_assertions()`, PID canonicalization |
-| **Detectado en** | Sesión post-hackathon 2026-06-25, adversarial fuzzing |
+| **Detectado en** | Sesión post-project-sprint 2026-06-25, adversarial fuzzing |
 
 ### Descripción
 
@@ -1322,7 +1322,7 @@ sobre superficie ya cubierta.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07, Grupo B / B3): detector stderr portado al motor V4 (`classify_vol3_stderr` + `MemoryImageFormatError` + señal `unanalyzed`), tests rojos primero — ver B-087 |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07, Grupo B / B3): detector stderr portado al motor V4 (`classify_vol3_stderr` + `MemoryImageFormatError` + señal `unanalyzed`), tests rojos primero — ver B-087 |
 | **Severidad** | P2 — produce error poco informativo en lugar de diagnóstico claro |
 | **Archivo** | `vigia/sift/memory_forensics.py` (o el caller que invoca Volatility3) |
 | **Detectado en** | Sesión 2026-06-27 |
@@ -1455,7 +1455,7 @@ pip install defusedxml>=0.7.1
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07, Grupo B / B4): VIGIA_VOL3_TIMEOUT + escalado por tamaño + rastro completo en pipeline_meta (timeout_partial/timeout_all) — ver B-087 |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07, Grupo B / B4): VIGIA_VOL3_TIMEOUT + escalado por tamaño + rastro completo en pipeline_meta (timeout_partial/timeout_all) — ver B-087 |
 | **Severidad** | P1 — el pipeline sella un bundle con 0 señales sin advertir que Volatility3 no terminó |
 | **Archivo** | `vigia/pipeline/` / `vigia_agent.py` (orquestador de subprocess vol3) |
 | **Detectado en** | Sesión 2026-06-27, batch NARCOS SRL-2018, 12 dumps ≥4 GB |
@@ -1544,8 +1544,8 @@ registrando el timeout usado en `pipeline_meta`. Tanda B.
 | **Archivo** | `vigia_scorer.py` (scorer standalone, entry point principal Mode 1) |
 | **Función** | Módulo-level — tabla de lookup `_EPC_FACTOR_TABLE` |
 | **Líneas originales** | 85–100 (valores k=4..15 en la tabla) |
-| **Commit fix** | `04506c0` — POST HACKATHON: fix B-EPC |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Commit fix** | `04506c0` — POST project-sprint: fix B-EPC |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -1641,8 +1641,8 @@ print('PASS — todos los valores son exactamente (19/20)^k')
 | **Archivos** | `sift_orchestrator.py` (línea 179), `run_all_agent.py` (línea 84), `run_llm_cases.py` (línea 54) |
 | **Función** | `SIFTOrchestrator._build_hypothesis()`, `extract_verdict_from_bundle()`, `_HYP_MAP` |
 | **Líneas originales** | sift_orchestrator.py:179, run_all_agent.py:81–86, run_llm_cases.py:51–56 |
-| **Commit fix** | `60e4d65` — POST HACKATHON: fix ABSTAIN_DETECTED |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Commit fix** | `60e4d65` — POST project-sprint: fix ABSTAIN_DETECTED |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -1737,8 +1737,8 @@ Casos afectados corregidos: SEP800, SET68I y ANDROID11 ahora sellan con
 | **Archivo** | `sift_orchestrator.py` |
 | **Función** | Volatility3 orchestrator path — verdict emission |
 | **Línea original** | 337 |
-| **Commit fix** | `1b0df1c` — POST HACKATHON: fix B-021/B-022 |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Commit fix** | `1b0df1c` — POST project-sprint: fix B-021/B-022 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -1805,8 +1805,8 @@ assert orchestrator.build_vol3_verdict(avg=Fraction(1, 10)) == "SUSPICION_DETECT
 | **Archivo** | `run_all_agent.py` |
 | **Función** | Accuracy comparator dict |
 | **Línea original** | 168 |
-| **Commit fix** | `1b0df1c` — POST HACKATHON: fix B-021/B-022 |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Commit fix** | `1b0df1c` — POST project-sprint: fix B-021/B-022 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -1870,8 +1870,8 @@ assert comparator.compare(bundle, expected) == "PASS"
 | **Archivo** | `vigia_scorer.py` |
 | **Función** | `_apply_quadripartite()` |
 | **Línea original** | 332 |
-| **Commit fix** | `fb95648` — POST HACKATHON: fix B-023 |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Commit fix** | `fb95648` — POST project-sprint: fix B-023 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -1951,8 +1951,8 @@ except ValueError as e:
 | **Archivo** | `vigia_scorer.py` |
 | **Función** | EPC (Evidence Provenance Chain) scoring path |
 | **Línea original** | 476 |
-| **Commit fix** | `fb95648` — POST HACKATHON: fix B-023 |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Commit fix** | `fb95648` — POST project-sprint: fix B-023 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -2037,7 +2037,7 @@ assert epc == Fraction(1, 10)
 | **Función** | `_dround()`, `_dsum()`, and scoring formula path |
 | **Línea original** | N/A — pervasive architectural question |
 | **Commit fix** | — |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -2126,7 +2126,7 @@ la Tanda B del TRIAGE_BUGS_LIMITACIONES_20260703.md.
 | **Función** | EPC / provenance trust scoring path |
 | **Línea original** | 474 |
 | **Commit fix** | — |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -2237,7 +2237,7 @@ clamp >1, y control de que valores válidos no cambian.
 | **Función** | EBS path (line 195) and vol3 path (line 340) |
 | **Líneas originales** | 195, 340 |
 | **Commit fix** | — |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -2324,7 +2324,7 @@ conclusivo legítimo no se degrada.
 | **Función** | Post-scoring agent action dispatch |
 | **Línea original** | 737 |
 | **Commit fix** | — |
-| **Detectado en** | Sesión post-hackathon 2026-06-28 |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28 |
 
 ### Descripción
 
@@ -2388,7 +2388,7 @@ Tests: `TestB028IntentAlertFloor` (3).
 
 ---
 
-## AUDITORÍA DE SESIÓN — Epistemic State Fuzzing (2026-06-28, día 14 post-hackathon)
+## AUDITORÍA DE SESIÓN — Epistemic State Fuzzing (2026-06-28, día 14 post-project-sprint)
 
 This section documents the audit methodology applied in the 2026-06-28 session so
 that future sessions do not re-audit already-covered ground. It is an epistemic
@@ -2488,7 +2488,7 @@ impacto forense Daubert, y estado del fix.
 | **Función** | `classify()` — Check 3 ABSTAIN branch |
 | **Líneas originales** | 297–303 |
 | **Commit fix** | — |
-| **Detectado en** | Sesión post-hackathon 2026-06-28, `quadripartite.py` state space audit |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28, `quadripartite.py` state space audit |
 
 ### Descripción
 
@@ -2561,7 +2561,7 @@ Before treating this as documentation-only:
 | **Función** | `classify()` — fallback path |
 | **Línea original** | 397 |
 | **Commit fix** | — |
-| **Detectado en** | Sesión post-hackathon 2026-06-28, `quadripartite.py` state space audit |
+| **Detectado en** | Sesión post-project-sprint 2026-06-28, `quadripartite.py` state space audit |
 
 ### Descripción
 
@@ -2765,7 +2765,7 @@ estanca porque el fix se registró bajo L-037b sin cerrar B-040.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-04). El borde float NO está en el decision path. |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-04). El borde float NO está en el decision path. |
 | **Severidad** | ~~P0~~ → cosmético (el float es el contrato de transporte de `SignalOutput`, no una fuga de determinismo) |
 | **Archivo** | `vigia/sift/ios_forensics.py` |
 | **Detectado en** | Sesión 2026-06-29; zanjado con test de determinismo 2026-07-04 |
@@ -2803,7 +2803,7 @@ z distintos, incl. las ramas altas). 14 tests. Sigue sin cambio de código.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-04). Igual que B-042. |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-04). Igual que B-042. |
 | **Severidad** | ~~P0~~ → cosmético |
 | **Archivo** | `vigia/sift/android_forensics.py` (y `macos_forensics.py`, misma forma) |
 
@@ -2835,7 +2835,7 @@ lossless para el decision path en los tres. Ver B-042 para el detalle.
 
 ---
 
-## Sesión de Auditoría — Epistemic State Fuzzing (2026-06-28, día 14 post-hackathon)
+## Sesión de Auditoría — Epistemic State Fuzzing (2026-06-28, día 14 post-project-sprint)
 
 Esta sección documenta la metodología aplicada en la sesión de auditoría del 2026-06-28.
 Su propósito es evitar que sesiones futuras cubran el mismo terreno. Cada técnica está
@@ -3910,7 +3910,7 @@ la clase, no re-etiqueta casos). Tests: `TestP2DProvenanceCollapsedAbstain` (2).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03). Decisión de diseño: el gate ES anotación, no orden |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03). Decisión de diseño: el gate ES anotación, no orden |
 | **Severidad** | P2 — divergencia de caminos de veredicto (familia B-058) + log engañoso (lente 9) |
 | **Archivo** | `vigia/pipeline/pipeline.py:676-720` |
 | **Alcance** | Modo 4 / CLI standalone (`vigia` en pyproject). **No afecta al Modo 1** (`vigia_agent.py` → `sift_orchestrator`), que no pasa por `pipeline.py` |
@@ -3953,7 +3953,7 @@ decisión intacta y log honesto.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03) |
 | **Severidad** | P2 — módulo de enriquecimiento desactivado silenciosamente con el input documentado del propio CLI |
 | **Archivo** | `vigia/core/forensic_adapter.py:134,166,184` (crash) + `vigia/pipeline/pipeline.py:1262` (origen del None) |
 | **Alcance** | Camino CLI `run_vigia` (Modo 4). El bridge no está afectado (siempre construye el dict de metadata) |
@@ -3992,7 +3992,7 @@ que "CAIE failed (non-blocking)" ya no aparece en el log.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03) |
 | **Severidad** | P2 — familia L-023: un crash a mitad de escritura deja un artefacto de custodia truncado en disco |
 | **Archivo** | `vigia/pipeline/evidence_bundle.py` (PDF/ledger/manifest/firma), `vigia/pipeline/vigia_integration_bridge.py:1185,1215` (bundle sellado y reporte), `vigia/pipeline/security_evidence_registry.py:187` (export del ledger) |
 | **Detectado en** | Barrido de invariantes, lente "operación sin inversa/atomicidad" (2026-07-03) |
@@ -4029,7 +4029,7 @@ destino cuando la escritura falla a mitad de camino.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03), opciones A+B aprobadas |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03), opciones A+B aprobadas |
 | **Severidad** | P2 — contradicción interna citable en la narrativa sellada (44/198 bundles del corpus) |
 | **Archivo** | `vigia_agent.py` (`_generate_narrative`, bloque FINAL ALERT LEVEL) |
 | **Alcance** | Modo 1 (agente). Solo narrativa: `agent_verdict`, exit codes y el comparador del corpus no cambian |
@@ -4100,7 +4100,7 @@ abierta y es decisión de doctrina.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03). Implementa AUDITORIA_MOBILE_WHITELIST §4 Fase 1; cierra la propuesta de B-060 |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03). Implementa AUDITORIA_MOBILE_WHITELIST §4 Fase 1; cierra la propuesta de B-060 |
 | **Severidad** | P2 — evidencia mobile sin perfil: excluida de CAIE (skip silencioso) y puntuada con fallback no calibrado |
 | **Archivo** | `vigia/tools/caie.py` (EVIDENCE_PROFILES), `vigia/core/forensic_adapter.py` (los 3 mapas) |
 | **Tag de restauración** | `pre-fase1-mobile-whitelist-20260703-175549` |
@@ -4134,7 +4134,7 @@ Corpus agente 198/198. Comparativa scorer sobre 267 casos: **0 flips,
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03) |
 | **Severidad** | P2 — bypass de spoofability vía tipo inventado (el que `caie.py` `add_artifact` declara prevenir, abierto en el camino del scorer) |
 | **Archivo** | `vigia/tools/caie.py` (`Artifact.profile` + default duplicado inline en `__post_init__`), `vigia_scorer.py:514` (weight default) |
 | **Detectado en** | AUDITORIA_MOBILE_WHITELIST §3.2, hallazgo colateral cuantificado |
@@ -4202,7 +4202,7 @@ del experimento §3.2, y tipos mobile fuera del fallback.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03) |
 | **Severidad** | P1 — falso positivo MALICE en caso de intención genuinamente disputada (la clase de error más cara bajo Daubert: atribución indebida) |
 | **Archivo** | `vigia_scorer.py` (gate de corroboración, rama `final_score > 0.33`) |
 | **Detectado en** | Corrida comparativa de B-067 (FP latente bajo valores legacy); confirmado como FP real leyendo el caso |
@@ -4313,7 +4313,7 @@ archivada como artefacto de sesión (baseline vs post, 267 casos).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-03). Opción C de AUDITORIA_ABDUCTIVA_NGDC003_FP; ataca la causa raíz (b) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-03). Opción C de AUDITORIA_ABDUCTIVA_NGDC003_FP; ataca la causa raíz (b) |
 | **Severidad** | P2 — inflación de score/confianza de malicia por evidencia narrativa (1 canal que B-068 no cerró) |
 | **Archivo** | `vigia/tools/caie.py` (registro `evidence_role`), `vigia_scorer.py` (filtro narrativa + refactor del gate B-068) |
 | **Tag de restauración** | `pre-b070-signalclass-20260703-230411` |
@@ -4377,7 +4377,7 @@ unificado completo de B-060 (layer+ontology+profile+role en una sola fuente).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-04) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-04) |
 | **Severidad** | P1 — falso INTENT/MALICE (familia P0-A: incapacidad de análisis presentada como señal) |
 | **Archivo** | `ios_forensics.py::_analyze_contacts`, `android_forensics.py::_analyze_contacts` + `_analyze_call_log` |
 | **Detectado en** | AUDITORIA_COBERTURA_MOBILE_SIFT §D |
@@ -4419,7 +4419,7 @@ escala, empty real sí, flags end-to-end). Suite 489, corpus 198/198.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-04) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-04) |
 | **Severidad** | P2 — detección viva pero sin efecto en el veredicto |
 | **Archivo** | `vigia/sift/ios_forensics.py::to_signal` |
 | **Detectado en** | AUDITORIA_COBERTURA_MOBILE_SIFT §A |
@@ -4461,7 +4461,7 @@ existentes sin cambio). Suite 509, corpus 198/198. Restore tag:
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-04). Decisión de Anna: VIGÍA debe detectar SIP disabled desde chequeo real. |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-04). Decisión de Anna: VIGÍA debe detectar SIP disabled desde chequeo real. |
 | **Severidad** | P1 — escalación anti-forense inalcanzable |
 | **Archivo** | `vigia/sift/macos_forensics.py` (`_detect_sip_status` nuevo + wire en `analyze`) |
 | **Detectado en** | AUDITORIA_COBERTURA_MOBILE_SIFT §A (confirmado empíricamente: `SIP_DISABLED` solo aparecía donde se lee) |
@@ -4516,7 +4516,7 @@ corpus 198/198. Restore tag: `pre-b074-nvram-20260704-...`.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-04) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-04) |
 | **Severidad** | P1 — escritura en evidencia (viola invariante read-only) + DB vacía silenciosa |
 | **Archivo** | `vigia/sift/_sql_utils.py` (nuevo) + los 3 `_safe_sqlite_connect` |
 | **Detectado en** | AUDITORIA_COBERTURA_MOBILE_SIFT §C / patrón sistémico S1 |
@@ -4640,7 +4640,7 @@ decisiones abiertas (doc §4 y §5).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-06), commit `ffe5693` |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-06), commit `ffe5693` |
 | **Severidad** | P1 — continuación de A1/P2-C (PLAN_ABDUCTIVO Fase 1): sin la fuga de expected_verdict (B-075), el agente carecía de señal semántica propia |
 | **Archivo** | `vigia_scorer.py`, `vigia/vigia_sift_bridge.py` |
 | **Documento** | `docs/FASE2_EVIDENCIA_EXCULPATORIA.md` |
@@ -4658,7 +4658,7 @@ investigación de Fase 2.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-06), commits `e10a364`, `e649307`, `2275316` |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-06), commits `e10a364`, `e649307`, `2275316` |
 | **Severidad** | P1 — resultados de búsqueda forense silenciosamente vacíos |
 | **Archivo** | `vigia/security/sandbox.py` |
 
@@ -4679,7 +4679,7 @@ investigación de Fase 2.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-06), commit `0daf5a9` |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-06), commit `0daf5a9` |
 | **Severidad** | P1 — un filtro de sobreinterpretación que crashea no debe dejar pasar el caso |
 | **Archivo** | `vigia/core/eco_check.py`, `vigia_scorer.py` |
 | **Documento** | `docs/AUDIT_SEALED_VERDICT_SECURITY.md` (hallazgo Q2) |
@@ -4694,7 +4694,7 @@ la revisión externa del patch. Suite verde.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-06/07), commits `dce9040`, `606469d` |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-06/07), commits `dce9040`, `606469d` |
 | **Severidad** | P1 — patrón pre-L-023 (open("w") directo) en el artefacto de custodia primario |
 | **Archivo** | `vigia_agent.py`, `vigia/core/atomic_io.py`, `vigia/models/ebs.py:847` y `:1174` |
 | **Documento** | `docs/AUDIT_SEALED_VERDICT_SECURITY.md` (hallazgo Q4) |
@@ -4716,7 +4716,7 @@ consumidores de producción; pipeline usa core/ebs_v1 + core/bundle_builder).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07), commits `433d61a` (audit), `f85f171` (fixes), `1d84c84` (doctrina) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07), commits `433d61a` (audit), `f85f171` (fixes), `1d84c84` (doctrina) |
 | **Severidad** | P1 — agregar evidencia inculpatoria podía BAJAR el score (no-monotonicidad) |
 | **Archivo** | `vigia_scorer.py` |
 | **Documento** | `docs/REDTEAM_ROUND2_MONOTONICITY.md` |
@@ -4734,7 +4734,7 @@ doctrina): relabel de esas 3 etiquetas → corpus **166/199**.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07), commits `03f6c10` (audit), `22f6edc`, `b981803`, `e0e7be0` |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07), commits `03f6c10` (audit), `22f6edc`, `b981803`, `e0e7be0` |
 | **Severidad** | P1/P2 — integridad del sello y del ground truth |
 | **Archivo** | `vigia/tools/caie.py`, `vigia/core/canonicalize.py`, `vigia/core/hash_chain.py`, `verify_tool_log.py`, runner |
 | **Documento** | `docs/REDTEAM_ROUND3_EMERGENT.md` |
@@ -4792,7 +4792,7 @@ doctrina): relabel de esas 3 etiquetas → corpus **166/199**.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07), commits `b620385` (censo), `15e858d` (fixes) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07), commits `b620385` (censo), `15e858d` (fixes) |
 | **Severidad** | P2 — precisión y doctrina Fraction-pura; ningún sitio violaba determinismo |
 | **Archivo** | `vigia/sift/android_forensics.py`, `vigia/sift/_math_utils.py`, `vigia/inference/abductive_reasoner.py` |
 | **Documento** | `docs/AUDIT_P0001_FLOAT_CENSUS.md` |
@@ -4843,7 +4843,7 @@ hallados por búsqueda exhaustiva). Suite verde, corpus 166/199, 0 flips.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-06), commits `b3246c9`, `f1e3f75`, `b43a8af`, `b31c4c5`, `c865da9` |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-06), commits `b3246c9`, `f1e3f75`, `b43a8af`, `b31c4c5`, `c865da9` |
 | **Severidad** | P1 — fuga indirecta de etiquetas y escaleras rotas |
 | **Documento** | `docs/AUDITORIA_FUGA_INDIRECTA.md` |
 
@@ -4872,7 +4872,7 @@ base honesta sobre la que Fase 2 (B-077) midió su +13.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07) |
 | **Severidad** | P2 — higiene de corpus; precondición del dataset de calibración (Tanda C / A4) |
 | **Archivo** | `validate_case.py`, `scripts/complete_acquisition_metadata.py` (nuevo), 145 casos del corpus |
 | **Antecedente** | AUDITORIA_MOTOR_SIN_LABEL §1 (54/199 PASS) y §3 (hipótesis causal ya refutada: metadata ausente ≠ FP/FN) |
@@ -4924,7 +4924,7 @@ narrativos. 145 casos tocados.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07) |
 | **Severidad** | P2 — deuda de arnés; los 3 módulos mobile tenían ≈15% de cobertura vs 77–89% de sus hermanos SIFT |
 | **Archivo** | `tests/test_mobile_pins_s2_ladder.py`, `tests/test_mobile_pins_s3_timestamps.py`, `tests/test_mobile_pins_s4_s5_safe_helpers.py` (nuevos); fixes S4/S5 en los 3 módulos mobile |
 | **Antecedente** | AUDITORIA_COBERTURA_MOBILE_SIFT (patrones S2–S5); decisión de Anna: arnés antes que Grupo B |
@@ -4972,7 +4972,7 @@ movimientos observados son los ya documentados en B-085).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07), commits `7ce09e5`, `2f9ee9b`, `1fc85d3`, `2572958`, `3737946` |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07), commits `7ce09e5`, `2f9ee9b`, `1fc85d3`, `2572958`, `3737946` |
 | **Severidad** | P1–P3 según ítem |
 | **Antecedente** | PLAN_ABDUCTIVO_PENDIENTES §2 Grupo B; AUDITORIA_INVARIANTES_ASIMETRIAS (B-061, A-1, A-2) |
 
@@ -5182,7 +5182,7 @@ crasheaba `build_timeline`; la timeline desaparecía del bundle en silencio).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-10), test rojo primero |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-10), test rojo primero |
 | **Severidad** | P3 — robustez; la señal timeline es derivada (no afecta veredicto), pero su pérdida era silenciosa |
 | **Archivo** | `vigia/sift/unified_timeline_engine.py` (`_extract_timestamp`, `_extract_entity`, `build_timeline`) |
 | **Detectado en** | Reproducción de B-090 (2026-07-10) — el test de timeline vacía crasheó con una señal legal |
@@ -5208,7 +5208,7 @@ metadata al motor; el fix solo cubre el caso de falla).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-07) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-07) |
 | **Severidad** | P1 — 95 logs irrelevantes compraban MALICE (drowning por volumen del mismo canal) |
 | **Archivo** | `vigia_scorer.py` (etapa 2 + gate B-068 v2), `vigia/tools/caie.py` (classify_domain v2 revivido) |
 | **Antecedentes** | docs/TAXA_DOMINIOS_RECOLECCION.md (taxonomía v2, CR-001..004); docs/BASELINE_TRIPLE_CASTIGO.md (curvas pre-fix) |
@@ -5314,7 +5314,7 @@ era el último módulo en la conexión legacy.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-09), aplicado con gate comparativo (patrón B-069) |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-09), aplicado con gate comparativo (patrón B-069) |
 | **Severidad** | P2 — el vector de drowning de BREAK-014 (L-049) seguía abierto para la vía mobile |
 | **Archivo** | `vigia/tools/caie.py` (`_DOMAIN_MAP`), `tests/test_r4_3_domain_saturation.py` |
 | **Antecedentes** | `docs/MACOS_MODULES_DESIGN.md` §9.1-b (donde se detectó y razonó el mapeo); `docs/TAXA_DOMINIOS_RECOLECCION.md` (el censo fue sobre `data/cases/`, donde la banda mobile no aparece — "ningún tipo queda en UNKNOWN" era cierto solo para el corpus) |
@@ -5389,7 +5389,7 @@ distinto, no reclasificar este tipo.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — POST HACKATHON (2026-07-10), test rojo primero + gate comparativo |
+| **Estado** | RESUELTO — POST project-sprint (2026-07-10), test rojo primero + gate comparativo |
 | **Severidad** | P1 — anti-patrón Daubert: veredicto no-NOISE sin explicación en el bundle sellado |
 | **Archivo** | `vigia_scorer.py` (retorna `caie_fracture_details`), `sift_orchestrator.py` (`_motor_caie_summary`, `_resolve_hypothesis`, `_analyze_ebs_json`), `vigia_agent.py` (`_generate_narrative`) |
 | **Detectado en** | Cierre de B-041 (2026-07-10): red-team de la hipótesis de divergencia N12 entre la CAIE del orquestador (narrativa) y la CAIE viva del scorer (veredicto) |
@@ -5738,7 +5738,7 @@ y mantener 4 donde está.
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia/pipeline/pipeline.py` |
 | **Función** | `VigiaPipeline.load_and_verify()`, `VigiaPipeline.verify_bundle_external()` |
-| **Commit fix** | "POST HACKATHON: fix forensics package shadowing in bundle verification (B-097)" (número pre-renumeración; ver nota) |
+| **Commit fix** | "POST project-sprint: fix forensics package shadowing in bundle verification (B-097)" (número pre-renumeración; ver nota) |
 | **Detectado en** | Auditoría de pipeline 2026-07-10 (`PIPELINE_AUDIT_2026-07-10.md`, punto 6) |
 
 ### Descripción
@@ -5782,7 +5782,7 @@ con el shadow activo, ambos paths de verificación).
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia/pipeline/pipeline.py`, `vigia/core/likelihood_engine.py` |
 | **Función** | `VigiaPipeline.__init__()`, `run_vigia()`, `LikelihoodEngine.__init__()` |
-| **Commit fix** | "POST HACKATHON: revive dead H28 calibrator path and stop swallowing its failures (B-098)" |
+| **Commit fix** | "POST project-sprint: revive dead H28 calibrator path and stop swallowing its failures (B-098)" |
 | **Detectado en** | Auditoría de pipeline 2026-07-10 (punto 2) |
 
 ### Descripción
@@ -5827,7 +5827,7 @@ cambio.
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia/pipeline/pipeline.py`, `vigia/core/risk_bounded_layer.py` |
 | **Función** | bloques H27 de `run_full()` y `run_vigia()`; nuevo `RiskBoundedDecisionLayer.internal_drift_from_z_scores()` |
-| **Commit fix** | "POST HACKATHON: replace degenerate H27 internal-drift PSI with chi2-gated analytic estimator (B-099)" |
+| **Commit fix** | "POST project-sprint: replace degenerate H27 internal-drift PSI with chi2-gated analytic estimator (B-099)" |
 | **Detectado en** | Auditoría de pipeline 2026-07-10 (punto 3) |
 
 ### Descripción
@@ -5872,7 +5872,7 @@ resultados de corpus producidos con el estimador saturado (ver L-054).
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia_agent.py` |
 | **Función** | `_generate_narrative()` (piso de alerta B-065) |
-| **Commit fix** | "POST HACKATHON: INDETERMINATE alert for ABSTAIN verdicts + startup dep-drift warning (B-100, B-101)" |
+| **Commit fix** | "POST project-sprint: INDETERMINATE alert for ABSTAIN verdicts + startup dep-drift warning (B-100, B-101)" |
 | **Detectado en** | Auditoría de pipeline 2026-07-10 (punto 5); `docs/AUDIT_NARRATIVAS_20260702.md` (FALLO_OCULTO PARCIAL) |
 
 ### Descripción
@@ -5901,7 +5901,7 @@ específica. NOISE genuino conserva LOW (regresión-testeado). Regresión:
 | **Estado** | RESUELTO (código) — la instalación en el entorno de ejecución real es operacional |
 | **Archivo** | `vigia_agent.py` |
 | **Función** | nuevo `_warn_missing_critical_deps()` al inicio de `main()` |
-| **Commit fix** | "POST HACKATHON: INDETERMINATE alert for ABSTAIN verdicts + startup dep-drift warning (B-100, B-101)" |
+| **Commit fix** | "POST project-sprint: INDETERMINATE alert for ABSTAIN verdicts + startup dep-drift warning (B-100, B-101)" |
 | **Detectado en** | Auditoría de pipeline 2026-07-10 (punto 5) |
 
 ### Descripción
@@ -5933,7 +5933,7 @@ commit.
 |-------|-------|
 | **Estado** | RESUELTO (detectado por code review adversarial en la misma sesión que lo introdujo) |
 | **Archivo** | `vigia/pipeline/pipeline.py`, `vigia/core/likelihood_engine.py`, `vigia/core/lr_calibration.py` |
-| **Commit fix** | "POST HACKATHON: code review fixes — calibration stacking (B-102), NaN drift (B-103), ABSTAIN alert gaps" |
+| **Commit fix** | "POST project-sprint: code review fixes — calibration stacking (B-102), NaN drift (B-103), ABSTAIN alert gaps" |
 | **Detectado en** | Code review de 8 ángulos sobre los fixes de la sesión (B-098..B-101 y B-106) (2026-07-10) |
 
 ### Descripción
@@ -6002,7 +6002,7 @@ None (indeterminado → fallback externo documentado). Regresión:
 |-------|-------|
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia/core/risk_bounded_layer.py` (`internal_drift_from_z_scores`) |
-| **Commit fix** | "POST HACKATHON: bit-for-bit deterministic H27 drift kernel — no libm in the sealed path (B-104)" |
+| **Commit fix** | "POST project-sprint: bit-for-bit deterministic H27 drift kernel — no libm in the sealed path (B-104)" |
 | **Detectado en** | Code review de 8 ángulos (hallazgo diferido, ángulo convenciones §5.2) |
 
 ### Descripción
@@ -6036,7 +6036,7 @@ de trazabilidad del review).
 |-------|-------|
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia/tools/caie.py` (~1374, ~1932), `vigia_agent.py` (`_json_serial`) |
-| **Commit fix** | "POST HACKATHON: fix Decimal severity leak that killed cases at serialization (B-105)" |
+| **Commit fix** | "POST project-sprint: fix Decimal severity leak that killed cases at serialization (B-105)" |
 | **Detectado en** | Re-baseline de corpus 2026-07-11 — VIGIA-BREAK-016 selló MALICE a la mañana y devolvió NO_BUNDLE a la tarde con código idéntico |
 
 ### Descripción
@@ -6071,7 +6071,7 @@ rechazando. Regresión: `tests/test_b105_decimal_serialization.py`
 |-------|-------|
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia/core/fit_calibration.py`, `tests/integration/test_ebs_v1_integration.py`, `vigia_agent.py` |
-| **Commit fix** | "POST HACKATHON: fit_calibration import must raise, not exit; integration harness qualified imports (B-107)" |
+| **Commit fix** | "POST project-sprint: fit_calibration import must raise, not exit; integration harness qualified imports (B-107)" |
 | **Detectado en** | Intento de correr el harness de integración con numpy recién instalado (2026-07-11) |
 
 ### Descripción
@@ -6112,7 +6112,7 @@ gates (167/199 estable).
 |-------|-------|
 | **Estado** | RESUELTO |
 | **Archivo** | `vigia/security.py`, `vigia/vigia_namespace_shim.py`, `vigia/core/pipeline.py`, `vigia/forensics/vision_audit_final.py` (eliminados), `vigia/core/graph_stability.py` |
-| **Commit fix** | "POST HACKATHON: dead-module sweep + drift provenance beside the seal (B-109, B-110)" |
+| **Commit fix** | "POST project-sprint: dead-module sweep + drift provenance beside the seal (B-109, B-110)" |
 | **Detectado en** | Barrido de higiene post-L-052 (2026-07-11) |
 
 ### Descripción
@@ -6205,7 +6205,7 @@ por la misma razon que SECURE_DELETE_ARTIFACT.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — 2026-07-16, sesión post-hackathon (delegación a `add_artifact()`; ver B-136 para el hallazgo mayor de la misma auditoría) |
+| **Estado** | RESUELTO — 2026-07-16, sesión post-project-sprint (delegación a `add_artifact()`; ver B-136 para el hallazgo mayor de la misma auditoría) |
 | **Severidad** | P3 (guardrail bypass, no explotado en el caso probado) |
 | **Archivo** | `vigia/tools/caie.py` |
 | **Función** | `CrossArtifactIncongruenceEngine.add_from_tool_result()` (línea ~1135) vs `add_artifact()` (línea ~1089) |
@@ -6761,7 +6761,7 @@ in the live v2.2. Zero callers confirmed. Same pattern as B-125a.
 | **Archivo** | `vigia/sift/unified_timeline_engine.py` |
 | **Función** | `UnifiedTimelineEngine._extract_timestamp` (línea ~130) |
 | **Detectado en** | VIGIA-REAL-VANKO-2026 corrida RAW 2026-07-14 |
-| **Commit fix** | ver commit "POST HACKATHON: fix B-130 — UnifiedTimelineEngine crashes on int epoch timestamps" |
+| **Commit fix** | ver commit "POST project-sprint: fix B-130 — UnifiedTimelineEngine crashes on int epoch timestamps" |
 
 ### Descripción
 
@@ -6833,7 +6833,7 @@ no artefactual (empate persiste con la timeline funcionando).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — 2026-07-16, sesión post-hackathon (helper `_inject_acq_meta` + gate comparativo de corpus) |
+| **Estado** | RESUELTO — 2026-07-16, sesión post-project-sprint (helper `_inject_acq_meta` + gate comparativo de corpus) |
 | **Severidad** | P2 (metadata de adquisición ausente en señales derivadas; degradación honesta de base_trust a 0.10 para esas señales) |
 | **Archivos** | `vigia/sift/sift_orchestrator.py` (Gamma loop, pasos 6 y 8) |
 | **Detectado en** | VIGIA-REAL-VANKO-2026 corrida RAW 2026-07-14 |
@@ -6927,7 +6927,7 @@ paso 8 (AdversarialRobustness). Merge con la misma precedencia del Gamma loop:
 | **Severidad** | P1 (herramienta anti-forense activa no detectada → z sub-óptimo → contribuyó al ABSTAIN de VIGIA-REAL-VANKO-2026) |
 | **Archivo** | `vigia/sift/prefetch_analyzer.py` |
 | **Detectado en** | VIGIA-REAL-VANKO-2026 corrida RAW 2026-07-14 |
-| **Commit fix** | ver commit "POST HACKATHON: fix B-132 — prefetch anti-forensic calibration..." |
+| **Commit fix** | ver commit "POST project-sprint: fix B-132 — prefetch anti-forensic calibration..." |
 
 ### Descripción
 
@@ -7028,7 +7028,7 @@ genuinamente en vez de alucinar un veredicto cuando la evidencia es insuficiente
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — 2026-07-16, sesión post-hackathon (`knowledgeC.db` agregado a `_IOS_MARKER_FILES` + dry-run de routing) |
+| **Estado** | RESUELTO — 2026-07-16, sesión post-project-sprint (`knowledgeC.db` agregado a `_IOS_MARKER_FILES` + dry-run de routing) |
 | **Severidad** | P1 — el motor iOS se omite silenciosamente en cualquier extracción iOS que contenga knowledgeC.db |
 | **Archivos** | `vigia/sift/macos_forensics.py` (`_MACOS_MARKER_FILES`), `vigia/sift/ios_forensics.py` (`_IOS_MARKER_FILES`), `vigia_agent.py` (guarda B-048) |
 | **Detectado en** | VIGIA-MAGNET-2022-iOS-JESS, corrida RAW 2026-07-14 |
@@ -7135,7 +7135,7 @@ secuestra extracciones iOS completas.
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO (Wire) — 2026-07-16, sesión post-hackathon. WeChat via keychain sigue como limitación documentada (sin fix portátil entre versiones) |
+| **Estado** | RESUELTO (Wire) — 2026-07-16, sesión post-project-sprint. WeChat via keychain sigue como limitación documentada (sin fix portátil entre versiones) |
 | **Severidad** | P2 — falso negativo en detección de Wire; WeChat requiere análisis separado |
 | **Archivo** | `vigia/sift/ios_forensics.py::_detect_installed_apps` |
 | **Detectado en** | VIGIA-MAGNET-2022-iOS-JESS, análisis Mode 2 2026-07-14 |
@@ -7226,7 +7226,7 @@ requiere parseo de keychain — sigue como limitación documentada arriba).
 
 | Campo | Valor |
 |-------|-------|
-| **Estado** | RESUELTO — 2026-07-16, sesión post-hackathon (Opción A: `VIGIA_LOG_DIR`, consistente con `vigia/config.py`) |
+| **Estado** | RESUELTO — 2026-07-16, sesión post-project-sprint (Opción A: `VIGIA_LOG_DIR`, consistente con `vigia/config.py`) |
 | **Severidad** | P2 — violación del principio de evidencia read-only; no afecta la integridad del análisis |
 | **Archivo** | `vigia/security/security.py`, línea 47: `_DEFAULT_LOG_DIR` |
 | **Detectado en** | VIGIA-MAGNET-2022-iOS-JESS, dos corridas Mode 1 RAW 2026-07-14 |
@@ -7365,7 +7365,7 @@ cambio de comportamiento para instalaciones que ya seteaban `log_path` explícit
 | **Estado** | RESUELTO — Opción 1 aplicada 2026-07-17 en tres fases (perfiles de dominio documento, wiring de las 4 tools a `caie_artifacts`, absorción en el ensamblador de casos); ver bloque de resolución arriba |
 | **Severidad** | P2 — dead code que emite logs de auditoría falsos (`CAIE_ARTIFACT_INJECTED` sin efecto real); ninguna fractura de estos tools llegó jamás al veredicto |
 | **Archivos** | `vigia/tools/adversarial_nlp.py:1595`, `vigia/core/entanglement.py:597`, `vigia/forensics/temporal_forensics_redteam.py:740`, `vigia/forensics/vision_audit.py:514` |
-| **Detectado en** | Sesión post-hackathon 2026-07-16, auditoría B-114/B-115 |
+| **Detectado en** | Sesión post-project-sprint 2026-07-16, auditoría B-114/B-115 |
 
 ### Descripción (Peirceana)
 

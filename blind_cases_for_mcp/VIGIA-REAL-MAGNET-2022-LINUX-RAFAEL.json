@@ -30,7 +30,7 @@
         "acquisition_hash": "sha256:magnet_ctf_2022_linux_ubuntu2110_rafael_bash_history",
         "acquisition_timestamp": "2022-04-01T00:00:00Z",
         "write_blocker_used": true,
-        "examiner_id": "SANS_HACKATHON_2026 / Magnet-CTF-2022-Linux"
+        "examiner_id": "SANS_project-sprint_2026 / Magnet-CTF-2022-Linux"
       }
     },
     {
@@ -50,7 +50,7 @@
         "acquisition_hash": "sha256:magnet_ctf_2022_linux_ubuntu2110_rafael_bash_history_msf",
         "acquisition_timestamp": "2022-04-01T00:00:00Z",
         "write_blocker_used": true,
-        "examiner_id": "SANS_HACKATHON_2026 / Magnet-CTF-2022-Linux"
+        "examiner_id": "SANS_project-sprint_2026 / Magnet-CTF-2022-Linux"
       }
     },
     {
@@ -70,7 +70,7 @@
         "acquisition_hash": "sha256:magnet_ctf_2022_linux_ubuntu2110_rafael_homedir_tools",
         "acquisition_timestamp": "2022-04-01T00:00:00Z",
         "write_blocker_used": true,
-        "examiner_id": "SANS_HACKATHON_2026 / Magnet-CTF-2022-Linux"
+        "examiner_id": "SANS_project-sprint_2026 / Magnet-CTF-2022-Linux"
       }
     },
     {
@@ -90,7 +90,7 @@
         "acquisition_hash": "sha256:magnet_ctf_2022_linux_ubuntu2110_rafael_bash_history_httpserver",
         "acquisition_timestamp": "2022-04-01T00:00:00Z",
         "write_blocker_used": true,
-        "examiner_id": "SANS_HACKATHON_2026 / Magnet-CTF-2022-Linux"
+        "examiner_id": "SANS_project-sprint_2026 / Magnet-CTF-2022-Linux"
       }
     }
   ]

@@ -7,13 +7,13 @@ Generated: 2026-05-20T14:56:47.886081+00:00
 
 ## ENGLISH
 
-`vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. Developed for the SANS FIND EVIL Hackathon 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
+`vigia_scorer.py` is a deterministic forensic scoring engine within the VIGÍA suite. It evaluates digital artifacts against structured intentionality criteria to produce reproducible integer severity rankings. Developed for the SANS FIND EVIL project-sprint 2026 and proposed for integration into the SANS SIFT Workstation, it is released under Apache 2.0. The module supports threat-hunting triage without probabilistic heuristics, ensuring identical inputs always yield identical outputs—an essential property for courtroom admissibility and peer review.
 
 **Scientific Note.** Deterministic integer-based scoring eliminates stochastic variability, satisfying evidentiary reliability standards (e.g., Daubert) and ensuring platform-independent reproducibility.
 
 ## ESPAÑOL
 
-`vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones enteras reproducibles de severidad. Desarrollado para el SANS FIND EVIL Hackathon 2026 y propuesto para integrarse en la estación de trabajo SANS SIFT, se distribuye bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan salidas idénticas: propiedad esencial para la admisibilidad judicial y la revisión por pares.
+`vigia_scorer.py` es un motor forense de puntuación determinista del conjunto VIGÍA. Evalúa artefactos digitales mediante criterios estructurados de intencionalidad para generar clasificaciones enteras reproducibles de severidad. Desarrollado para el SANS FIND EVIL project-sprint 2026 y propuesto para integrarse en la estación de trabajo SANS SIFT, se distribuye bajo licencia Apache 2.0. El módulo facilita el triaje de caza de amenazas sin heurísticas probabilísticas, garantizando que entradas idénticas produzcan salidas idénticas: propiedad esencial para la admisibilidad judicial y la revisión por pares.
 
 **Nota científica.** La puntuación determinista basada en enteros elimina la variabilidad estocástica, satisfaciendo estándares de fiabilidad probatoria (p. ej., Daubert) y garantizando reproducibilidad independiente de la plataforma.
 

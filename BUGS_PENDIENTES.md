@@ -1466,7 +1466,7 @@ Re-medición: TTPs de label resueltos 50 → 59/124; techo contrafáctico
 UNKNOWN 130 → 127. `detect_phase` sigue con cero callers de producción.
 Documentación alineada: addendum en `KNOWN_LIMITATIONS.md` L-027 (el
 plan de tabla de mapeo queda supeditado a la medición) y nota de
-vigencia en `WHAT_IS_NEXT.md` (regla POST HACKATHON retirada).
+vigencia en `WHAT_IS_NEXT.md` (regla POST project-sprint retirada).
 
 ### Update 2026-08-27 (quinquies) — revisión adversarial del diff completo de la sesión: 6 hallazgos, todos verificados por ejecución y corregidos
 

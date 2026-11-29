@@ -27,7 +27,7 @@
         "Multiple concurrent LOTL instances is the signature of C2 framework (Cobalt Strike/Empire) maintaining multiple beacons or lateral movement threads",
         "LOTL count (12) matches injection count exactly — each LOLBAS process is a shellcode container"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -40,7 +40,7 @@
         "PAGE_EXECUTE_READWRITE in non-JIT processes is anomalous — legitimate Windows processes do not allocate +RWX memory outside JIT compilers",
         "Same injection pattern as RD-03 (7), RD-04 (33), RD-05 (43), RD-06 (4), WKSTN-04 (24) — identical attacker toolset deployed across all compromised hosts"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -53,7 +53,7 @@
         "RD server compromise via RDP lateral movement from RD-04 gives attacker interactive GUI access — higher privilege escalation than server-only compromise",
         "12 LOTL on RD-01 + 30 on RD-04 confirms distributed C2 resilience strategy: killing beacons on one RD server does not disrupt operations on others"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "Corpus cross-analysis — RD-02 PowerShell transcripts + vol3 multi-host comparison"
     }
   ],

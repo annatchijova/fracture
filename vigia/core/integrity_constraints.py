@@ -58,7 +58,7 @@ Autora principal: Anna Tchijova
 Diseño e implementación base: Kimi (Moonshot AI)
 Ajustes de seguridad e integración: Claude (Anthropic)
 Versión: 1.1 — 19 de mayo de 2026
-Audiencia: SANS FIND EVIL Hackathon 2026 / SIFT Workstation
+Audiencia: SANS FIND EVIL project-sprint 2026 / SIFT Workstation
 
 HISTORIAL DE PATCHES:
     B7     : condition_fn — helper _get_evidence_type soporta dicts y Artifact

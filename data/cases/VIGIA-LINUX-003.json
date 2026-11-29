@@ -198,14 +198,14 @@
   "source_dataset": "perfctl Malware — Aqua Nautilus Research, October 2024",
   "source_origin": "public_incident_report",
   "source_url": "https://www.aquasec.com/blog/perfctl-a-stealthy-malware-targeting-millions-of-linux-servers/",
-  "notes": "POST-HACKATHON — Linux corpus expansion. This case tests VIGÍA detection of anti-forensic tool subversion: the attacker compromised the tool used to detect them. The TOOL_SUBVERSION caie_fracture and the OBSERVABLE_VS_REPORTED_DIVERGENCE fracture are the core Peircean signals. The /proc kernel data is read-only and cannot be falsified by user-space code — this asymmetry is the decisive semiotics.",
+  "notes": "POST-project-sprint — Linux corpus expansion. This case tests VIGÍA detection of anti-forensic tool subversion: the attacker compromised the tool used to detect them. The TOOL_SUBVERSION caie_fracture and the OBSERVABLE_VS_REPORTED_DIVERGENCE fracture are the core Peircean signals. The /proc kernel data is read-only and cannot be falsified by user-space code — this asymmetry is the decisive semiotics.",
   "_consolidation": {
     "consolidated_at": "2026-06-26T00:00:00Z",
     "parser_version": "2.4",
     "schema_version": "1.1",
     "source_file": "VIGIA-LINUX-CORPUS.json",
     "source_origin": "public_incident_report",
-    "corpus_tag": "POST-HACKATHON"
+    "corpus_tag": "POST-project-sprint"
   },
   "schema_version": "1.1",
   "signals": [

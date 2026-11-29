@@ -32,7 +32,7 @@
         "acquisition_hash": "sha256:linux002_01_synthetic_20260626",
         "acquisition_timestamp": "2026-06-26T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "VIGIA Collective — POST-HACKATHON synthetic corpus"
+        "examiner_id": "VIGIA Collective — POST-project-sprint synthetic corpus"
       }
     },
     {
@@ -57,7 +57,7 @@
         "acquisition_hash": "sha256:linux002_02_synthetic_20260626",
         "acquisition_timestamp": "2026-06-26T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "VIGIA Collective — POST-HACKATHON synthetic corpus"
+        "examiner_id": "VIGIA Collective — POST-project-sprint synthetic corpus"
       }
     },
     {
@@ -82,7 +82,7 @@
         "acquisition_hash": "sha256:linux002_03_synthetic_20260626",
         "acquisition_timestamp": "2026-06-26T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "VIGIA Collective — POST-HACKATHON synthetic corpus"
+        "examiner_id": "VIGIA Collective — POST-project-sprint synthetic corpus"
       },
       "semantic_role": "exculpatory"
     },
@@ -110,7 +110,7 @@
         "acquisition_hash": "sha256:linux002_04_synthetic_20260626",
         "acquisition_timestamp": "2026-06-26T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "VIGIA Collective — POST-HACKATHON synthetic corpus"
+        "examiner_id": "VIGIA Collective — POST-project-sprint synthetic corpus"
       }
     },
     {
@@ -134,7 +134,7 @@
         "acquisition_hash": "sha256:linux002_05_synthetic_20260626",
         "acquisition_timestamp": "2026-06-26T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "VIGIA Collective — POST-HACKATHON synthetic corpus"
+        "examiner_id": "VIGIA Collective — POST-project-sprint synthetic corpus"
       }
     }
   ],
@@ -149,14 +149,14 @@
   "expected_mitre_ttps": [],
   "source_dataset": "VIGÍA Synthetic Corpus — Linux False Positive Suite",
   "source_origin": "synthetic_vigia_collective",
-  "notes": "POST-HACKATHON — Linux corpus expansion. This case is the paired NOISE counterpart to VIGIA-LINUX-001. It tests VIGÍA's ability to distinguish new-contributor + system-library patterns from actual supply chain attacks. The key discriminator is the tarball/git divergence check and the absence of pressure account infrastructure.",
+  "notes": "POST-project-sprint — Linux corpus expansion. This case is the paired NOISE counterpart to VIGIA-LINUX-001. It tests VIGÍA's ability to distinguish new-contributor + system-library patterns from actual supply chain attacks. The key discriminator is the tarball/git divergence check and the absence of pressure account infrastructure.",
   "_consolidation": {
     "consolidated_at": "2026-06-26T00:00:00Z",
     "parser_version": "2.4",
     "schema_version": "1.1",
     "source_file": "VIGIA-LINUX-CORPUS.json",
     "source_origin": "synthetic_vigia_collective",
-    "corpus_tag": "POST-HACKATHON"
+    "corpus_tag": "POST-project-sprint"
   },
   "schema_version": "1.1",
   "signals": [

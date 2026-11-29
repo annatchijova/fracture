@@ -2,7 +2,7 @@
 
 **Estado de este documento y del código asociado:**
 - Rama: `claude/xfail-reduction-strategy-cawyv2` (rama de feature). Base:
-  `main` post-hackathon. **PR: #10** (abierto 2026-07-17; revisor: pendiente
+  `main` post-project-sprint. **PR: #10** (abierto 2026-07-17; revisor: pendiente
   de asignar por el colectivo).
 - Commits: Tanda 1 = `43384b3`, Tanda 1.5 (caracterización H-01) = `4649568`,
   Tanda 1.6 (governance: triggers, L-062, FIXME, este header) = `bea1431`,

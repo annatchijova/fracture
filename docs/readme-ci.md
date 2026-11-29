@@ -86,7 +86,7 @@ Resultado: 12/12 checks PASARON
 export VIGIA_HMAC_KEY="tu_clave_hex"
 export VIGIA_HMAC_SALT="tu_salt_hex"
 
-python scripts/generate_release_bundle.py   --version v1.0.0-sans-hackathon   --output vigia-v1.0.0-sans.tar.gz
+python scripts/generate_release_bundle.py   --version v1.0.0-sans-project-sprint   --output vigia-v1.0.0-sans.tar.gz
 ```
 
 Esto genera:

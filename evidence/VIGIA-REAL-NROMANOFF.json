@@ -12,7 +12,7 @@
   },
   "case_id": "VIGIA-REAL-NROMANOFF",
   "case_name": "Stark Research Labs — Natasha Romanoff / Zeus Banking Trojan (2012)",
-  "source_dataset": "SANS FIND EVIL Hackathon 2026 — Rob T. Lee corpus / FOR508",
+  "source_dataset": "SANS FIND EVIL project-sprint 2026 — Rob T. Lee corpus / FOR508",
   "source_origin": "public_dataset",
   "source_url": "https://sansorg.egnyte.com/dd/HhH7crTYT4JK/",
   "abstention_risk": "low",

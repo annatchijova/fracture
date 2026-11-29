@@ -183,7 +183,7 @@ mantener DIFERIDO con esa dependencia explícita.
 
 Verificado: `bundle_builder.py:241` sigue siendo `open(path, "w")` directo —
 sin mkstemp, sin fsync, sin os.replace. La entrada dice "P0 — fix scheduled
-post-hackathon" (2026-06-09, hace ~3 semanas). Nota atenuante: el camino del
+post-project-sprint" (2026-06-09, hace ~3 semanas). Nota atenuante: el camino del
 agente (`vigia_agent.py main()`) SÍ re-verifica el digest contra disco
 post-write (fix P2-8), pero `bundle_builder` (Mode 4/API) no.
 

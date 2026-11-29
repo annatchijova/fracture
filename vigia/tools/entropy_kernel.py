@@ -25,7 +25,7 @@ Funciones exportadas:
   get_backend_info()            → dict               — diagnóstico del backend
 
 ─────────────────────────────────────────────────────────────────────────────
-VIGÍA SANS FIND EVIL Hackathon 2026
+VIGÍA SANS FIND EVIL project-sprint 2026
 ─────────────────────────────────────────────────────────────────────────────
 """
 from __future__ import annotations

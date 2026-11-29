@@ -22,7 +22,7 @@
 #   T7  Baseline poisoning (adaptive normalization, gradual drift)
 #   T8  Fractal consistency / absence topology
 #
-# TODOS LOS CASOS EN INGLES — requerimiento de hackathon SANS.
+# TODOS LOS CASOS EN INGLES — requerimiento de project-sprint SANS.
 #
 # INVARIANTES:
 #   - Sin floats en scores de criticidad (Fraction via assumption graph).

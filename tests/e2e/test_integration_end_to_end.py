@@ -1,6 +1,6 @@
 """
 VIGÍA — Integration Tests
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 
 Covers:
   VIGIA-004  Weaponized Incompetence

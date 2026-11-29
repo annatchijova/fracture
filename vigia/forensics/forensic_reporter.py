@@ -548,7 +548,7 @@ class VigiaForensicReporter:
         elements.append(Spacer(1, 0.5*inch))
         elements.append(Paragraph(
             "— END OF FORENSIC REPORT —<br/>"
-            "VIGÍA Forensic Systems · Colectivo AI · SANS Hackathon 2026",
+            "VIGÍA Forensic Systems · Colectivo AI · SANS project-sprint 2026",
             ParagraphStyle(name='Footer', parent=s['Normal'], 
                           alignment=TA_CENTER, fontSize=8, textColor=colors.grey)
         ))
@@ -714,7 +714,7 @@ class VigiaForensicReporter:
         canvas.drawString(72, letter[1] - 36, "VIGÍA FORENSIC SYSTEMS · FORENSIC REPORT")
         canvas.setFont('Helvetica', 8)
         canvas.setFillColor(colors.grey)
-        canvas.drawRightString(letter[0] - 72, letter[1] - 36, "CONFIDENTIAL · SANS HACKATHON 2026")
+        canvas.drawRightString(letter[0] - 72, letter[1] - 36, "CONFIDENTIAL · SANS project-sprint 2026")
 
         # Footer
         canvas.setFont('Helvetica', 8)
@@ -819,7 +819,7 @@ if __name__ == "__main__":
         case_metadata={
             "case_number": "TEST-2026-001",
             "analyst": "VIGÍA Collective",
-            "court": "SANS Hackathon",
+            "court": "SANS project-sprint",
         }
     )
     

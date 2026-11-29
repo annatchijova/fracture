@@ -133,14 +133,14 @@
   "why_not_malice": "All PUMAKIT-distinguishing signals are absent: no syscall hooking, no kernel module, no memfd_create, no rmdir abuse, no C2, no anti-debugging. The binary has verified provenance through Ansible deployment records with 8-month history. Process behavior is normal (low CPU, no network anomalies, no child processes, non-root user). Static analysis confirms standard Go task scheduler functionality consistent with documentation.",
   "source_dataset": "VIGÍA Synthetic Corpus — Linux Epistemic Boundary Suite",
   "source_origin": "synthetic_vigia_collective",
-  "notes": "POST-HACKATHON — Linux corpus expansion. Paired with VIGIA-LINUX-004. Tests whether VIGÍA can distinguish surface naming patterns from actual kernel-level rootkit indicators. The discriminator is depth of analysis: naming + entropy alone = SUSPICION; naming + kernel evidence = MALICE.",
+  "notes": "POST-project-sprint — Linux corpus expansion. Paired with VIGIA-LINUX-004. Tests whether VIGÍA can distinguish surface naming patterns from actual kernel-level rootkit indicators. The discriminator is depth of analysis: naming + entropy alone = SUSPICION; naming + kernel evidence = MALICE.",
   "_consolidation": {
     "consolidated_at": "2026-06-26T00:00:00Z",
     "parser_version": "2.4",
     "schema_version": "1.1",
     "source_file": "VIGIA-LINUX-CORPUS.json",
     "source_origin": "synthetic_vigia_collective",
-    "corpus_tag": "POST-HACKATHON"
+    "corpus_tag": "POST-project-sprint"
   },
   "signals": [
     {

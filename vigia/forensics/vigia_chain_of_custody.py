@@ -50,7 +50,7 @@ Uso:
   python3 vigia_chain_of_custody.py status
 
 ─────────────────────────────────────────────────────────────────────────────
-VIGÍA SANS FIND EVIL Hackathon 2026
+VIGÍA SANS FIND EVIL project-sprint 2026
 ─────────────────────────────────────────────────────────────────────────────
 """
 from __future__ import annotations

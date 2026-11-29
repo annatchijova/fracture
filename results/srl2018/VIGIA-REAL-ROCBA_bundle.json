@@ -11,7 +11,7 @@
   "acquisition": {
     "memory_tool": "Unknown (MRC.exe from D:\\Tools\\ \u2014 VB6)",
     "memory_date": "2020-11-16T02:32:38Z",
-    "source_dataset": "SANS FIND EVIL Hackathon 2026"
+    "source_dataset": "SANS FIND EVIL project-sprint 2026"
   },
   "overall_verdict": "MALICE",
   "overall_confidence": "HIGH",

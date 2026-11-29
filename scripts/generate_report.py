@@ -14,7 +14,7 @@ El reporte incluye:
   - MITRE ATT&CK TTPs detectadas
   - Narrativa Amicus Curiae en texto
 
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 """
 from __future__ import annotations
 import argparse
@@ -108,7 +108,7 @@ def generate_amicus_narrative(case: dict, result: dict) -> str:
         lines.append("")
 
     lines.append(f"Generated: {_utcnow()}")
-    lines.append("System: VIGÍA v2.0 — SANS FIND EVIL Hackathon 2026")
+    lines.append("System: VIGÍA v2.0 — SANS FIND EVIL project-sprint 2026")
     return "\n".join(lines)
 
 
@@ -122,7 +122,7 @@ def generate_report(cases_dir: str, output_path: str | None = None) -> dict:
 
     report = {
         "title": "VIGÍA Forensic Investigation Report",
-        "subtitle": "SANS FIND EVIL Hackathon 2026",
+        "subtitle": "SANS FIND EVIL project-sprint 2026",
         "generated_at": _utcnow(),
         "system_version": "2.0.0",
         "methodology": "Adversarial Forensic Epistemology (Peirce + Bayesian Trust Fusion + CAIE)",
@@ -216,7 +216,7 @@ def generate_report(cases_dir: str, output_path: str | None = None) -> dict:
         # Print human-readable summary
         print("\n" + "=" * 72)
         print("  VIGÍA FORENSIC INVESTIGATION REPORT")
-        print("  SANS FIND EVIL Hackathon 2026")
+        print("  SANS FIND EVIL project-sprint 2026")
         print("=" * 72)
         for case in report["cases"]:
             print(f"\n{'─' * 60}")

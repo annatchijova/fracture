@@ -76,7 +76,7 @@ vigia_cases_consolidated/
 Estos 10 casos están listos para:
 1. Ingestión por `vigia/pipeline/consolidate_cases.py`
 2. Ejecución con `run_vigia.sh` para generar Agent Execution Logs
-3. Inclusión en el Accuracy Report del hackathon
+3. Inclusión en el Accuracy Report del project-sprint
 
 ---
 

@@ -26,7 +26,7 @@
         "Timestamp 2018-08-31 19:47 coincides exactly with McAfee quarantine event on RD-02 (5B1B72B.EXE) — coordinated multi-host attack activity",
         "Mail server SMTP/Exchange position gives attacker external C2 relay capability via legitimate mail protocols (T1071.003)"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -39,7 +39,7 @@
         "LOTL confirmed via pslist is sufficient for HIGH confidence verdict independent of malfind result",
         "Timeout-resistant pattern: attacker using LOTL (not injected shellcode) may deliberately exploit Exchange memory size as cover for extended beacon dwell time"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -52,7 +52,7 @@
         "Mail server as C2 relay explains external communication: Exchange SMTP/IMAP ports (25, 143, 993) provide outbound channels that bypass standard egress filtering",
         "LARIAT C2 started 2018-08-19, mail server LOTL observed 2018-08-31 — 12-day delay consistent with C2 framework establishing foothold before executing LOTL phase"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "LARIAT C2 logs + corpus cross-analysis"
     }
   ],

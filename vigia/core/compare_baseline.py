@@ -1,7 +1,7 @@
 """
 scripts/compare_baseline.py
 ============================
-VIGÍA vs Naive Baseline — Comparación para demo hackathon.
+VIGÍA vs Naive Baseline — Comparación para demo project-sprint.
 
 Uso:
     python compare_baseline.py                         # todos los casos
@@ -16,7 +16,7 @@ El momento clave del demo (Kimi roadmap):
   "case_002: Naive→MALICE. VIGÍA→SUSPICION. Delta negativo.
    Esto es exactamente el false positive que cuesta investigaciones reales."
 
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 """
 from __future__ import annotations
 import argparse

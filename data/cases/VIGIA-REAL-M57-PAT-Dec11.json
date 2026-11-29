@@ -20,7 +20,7 @@
         "acquisition_hash": "sha256:m57_pat_2009-12-11_ram_image_pslist_msimn_scalc",
         "acquisition_timestamp": "2009-12-11T16:47:40Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026 / M57-Patents-DigitalCorpora"
+        "examiner_id": "SANS_project-sprint_2026 / M57-Patents-DigitalCorpora"
       }
     },
     {
@@ -37,7 +37,7 @@
         "acquisition_hash": "sha256:m57_pat_2009-12-11_ram_image_pslist_cmd_mdd",
         "acquisition_timestamp": "2009-12-11T16:57:41Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026 / M57-Patents-DigitalCorpora"
+        "examiner_id": "SANS_project-sprint_2026 / M57-Patents-DigitalCorpora"
       }
     },
     {
@@ -54,7 +54,7 @@
         "acquisition_hash": "sha256:m57_pat_2009-12-11_ram_image_pslist_termination_delta",
         "acquisition_timestamp": "2009-12-11T16:48:19Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026 / M57-Patents-DigitalCorpora"
+        "examiner_id": "SANS_project-sprint_2026 / M57-Patents-DigitalCorpora"
       }
     }
   ]

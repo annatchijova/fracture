@@ -25,7 +25,7 @@
         "Absence of active LOTL despite 4 injections: beacon may be in long sleep (hours/days) at 2018-09-07 acquisition time, or active LOTL terminated between infection and snapshot",
         "Low injection count (4) vs other RD servers (12-43) positions RD-06 as peripheral propagation target — attacker allocated minimal resources to this host"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -38,7 +38,7 @@
         "Dormant payload is a deliberate attacker OpSec choice: reduced network noise while maintaining persistence for future activation",
         "0 LOTL with 4 injections is the lowest activity signature in the compromised RD server set — consistent with attacker treating RD-06 as a reserve/fallback pivot"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -51,7 +51,7 @@
         "Dormant + no external connections + 4 injections: classic sleeper compromise — attacker pre-positioned on RD-06 for future use if primary pivots (RD-04, RD-01) are detected",
         "RD-06 dormant state increases forensic difficulty: standard network-based detection (IDS/IPS) would not alert on this host despite confirmed compromise"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "vol3 windows.netscan + corpus correlation"
     },
     {
@@ -64,7 +64,7 @@
         "RD-06 last in infection sequence: attacker priorities were RD-01 (12 LOTL) and RD-04 (30 LOTL) first, spreading to RD-06 as final redundancy",
         "Even dormant compromise provides attacker with persistence: if primary C2 pivots are cleaned, dormant RD-06 payload can be reactivated without re-exploitation"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "Corpus cross-analysis — LARIAT C2 logs"
     }
   ],

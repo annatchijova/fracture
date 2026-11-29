@@ -30,7 +30,7 @@ COMPLIANCE
 - Qwen: memory paranoia (ventanas, cursores, límites)
 - DeepSeek: secure file handling
 
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 """
 
 from __future__ import annotations

@@ -112,7 +112,7 @@ consistente con la decisión declarada.)
 
 ## Entregable para SANS
 
-Este log cumple con el requisito **"Agent Execution Logs"** del hackathon:
+Este log cumple con el requisito **"Agent Execution Logs"** del project-sprint:
 > "Logs estructurados de toda la comunicación agente-herramienta"
 
 Incluye:

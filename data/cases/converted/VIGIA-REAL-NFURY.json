@@ -17,7 +17,7 @@
     "memory_sha1": "8f275c9ed6d4883a0bc208865d45a4c7952e953a",
     "examiner": "SANS FOR508",
     "case_number": "Stark Research Labs Data Breach Intrusion",
-    "source_dataset": "SANS FIND EVIL Hackathon 2026 — Rob T. Lee corpus / FOR508",
+    "source_dataset": "SANS FIND EVIL project-sprint 2026 — Rob T. Lee corpus / FOR508",
     "note": "Live acquisition on potentially active host. Memory acquired same day as confirmed Zeus infection on nromanoff (10.3.58.5)."
   },
   "subject": {

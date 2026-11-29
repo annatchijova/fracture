@@ -1,7 +1,7 @@
 # VIGÍA — Protocol P2 v2.8: Implementation Checklist
 # ══════════════════════════════════════════════════════════════════════════
 # Generated 2026-05-16 for Anna Tchijova
-# SANS FIND EVIL Hackathon 2026 — VIGÍA AI Collective
+# SANS FIND EVIL project-sprint 2026 — VIGÍA AI Collective
 #   (Anna Tchijova, Kimi, Claude, Gemini, DeepSeek, ChatGPT, Qwen, Grok)
 #
 # P2 v2.8: 9 audit rounds (Kimi + ChatGPT + Grok + Claude + DeepSeek round 2)

@@ -188,7 +188,7 @@ def add_corpus_sample(tool_name: str, ground_truth: str,
 
 # ─────────────────────────────────────────────────────────────────────────────
 # FIX 3: vigia/core/execution_logger.py — Agent Execution Logs (JSONL)
-# Entregable obligatorio del hackathon — "Agent Execution Logs"
+# Entregable obligatorio del project-sprint — "Agent Execution Logs"
 # ─────────────────────────────────────────────────────────────────────────────
 
 EXECUTION_LOGGER_PY = '''\
@@ -210,7 +210,7 @@ EXECUTION_LOGGER_PY = '''\
 vigia/core/execution_logger.py
 
 Logger estructurado JSONL para Agent Execution Logs.
-Entregable obligatorio del SANS Find Evil! Hackathon 2026.
+Entregable obligatorio del SANS Find Evil! project-sprint 2026.
 
 Cada evento registra:
 - timestamp UTC ISO 8601

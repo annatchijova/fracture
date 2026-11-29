@@ -125,7 +125,7 @@ git diff
 git add -A
 git commit -m "SECURITY: P0+P1+P2 patches — TOCTOU, anti-silencing, float overflow, XML hardening, PATH validation"
 
-# 4. Tag para la hackathon
+# 4. Tag para la project-sprint
 git tag -a v1.1-security -m "Tanda de seguridad post-auditoría Kimi"
 ```
 
@@ -136,7 +136,7 @@ pip install defusedxml  # V07 — Protección XML
 ```
 
 ---
-*Generado por Kimi para el Colectivo VIGÍA — SANS Hackathon 2026*
+*Generado por Kimi para el Colectivo VIGÍA — SANS project-sprint 2026*
 
 
 ---

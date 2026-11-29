@@ -69,4 +69,4 @@ KNOWN LIMITATIONS
 - 52.113.194.132 not resolved to specific Azure service
 
 ---
-VIGIA v2.0 / Claude Code + MCP / SANS FIND EVIL Hackathon 2026
+VIGIA v2.0 / Claude Code + MCP / SANS FIND EVIL project-sprint 2026

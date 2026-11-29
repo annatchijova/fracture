@@ -2552,7 +2552,7 @@
     "new_protocol_requires": "P3 with distinct identifier", 
     "audit_trail": "All changes require multi-IA review + forensically signed commit", 
     "target_freeze_date": "2026-06-15", 
-    "target_freeze_date_note": "Target alignment with SANS FIND EVIL Hackathon 2026 submission. Advisory, not binding: freeze occurs only when freeze_criteria below are demonstrably met.", 
+    "target_freeze_date_note": "Target alignment with SANS FIND EVIL project-sprint 2026 delivery. Advisory, not binding: freeze occurs only when freeze_criteria below are demonstrably met.",
     "freeze_criteria": [
       "All canonical vectors empirically verified across 3+ backends", 
       "No open mathematical ambiguities", 

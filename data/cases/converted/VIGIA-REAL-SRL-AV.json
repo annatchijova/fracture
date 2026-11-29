@@ -23,7 +23,7 @@
         "acquisition_hash": "sha256:d46310ed50dbdcb99052627088d52d998a59bf23ec18c5b05d3235136f64c424",
         "acquisition_timestamp": "2018-09-07T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026",
+        "examiner_id": "SANS_project-sprint_2026",
         "pid_2476_start": "2018-08-21T01:41:51Z",
         "pid_7704_start": "2018-08-30T17:38:59Z",
         "nocturnal_operation": true
@@ -47,7 +47,7 @@
         "acquisition_hash": "sha256:d46310ed50dbdcb99052627088d52d998a59bf23ec18c5b05d3235136f64c424",
         "acquisition_timestamp": "2018-09-07T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026",
+        "examiner_id": "SANS_project-sprint_2026",
         "injected_process_count": 29,
         "admin_server_count": 31,
         "framework_consistent": true
@@ -71,7 +71,7 @@
         "acquisition_hash": "sha256:d46310ed50dbdcb99052627088d52d998a59bf23ec18c5b05d3235136f64c424",
         "acquisition_timestamp": "2018-09-07T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026",
+        "examiner_id": "SANS_project-sprint_2026",
         "kernel_base": "0xf80001a06000",
         "is_64bit": true
       }
@@ -94,7 +94,7 @@
         "acquisition_hash": "sha256:d46310ed50dbdcb99052627088d52d998a59bf23ec18c5b05d3235136f64c424",
         "acquisition_timestamp": "2018-09-07T00:00:00Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026"
+        "examiner_id": "SANS_project-sprint_2026"
       }
     }
   ],

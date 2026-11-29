@@ -167,4 +167,4 @@
 ---
 
 *Documento extraído del PDF "L_Magnani_2009_Abductive_Cognition_The_E.pdf"*
-*Para integración en README/paper de VIGÍA — POST-HACKATHON*
+*Para integración en README/paper de VIGÍA — POST-project-sprint*

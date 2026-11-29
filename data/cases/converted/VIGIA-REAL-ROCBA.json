@@ -7,7 +7,7 @@
   "acquisition": {
     "memory_tool": "Unknown (MRC.exe from D:\\Tools\\ — VB6 application)",
     "memory_acquire_date": "2020-11-16T02:32:38Z",
-    "source_dataset": "SANS FIND EVIL Hackathon 2026",
+    "source_dataset": "SANS FIND EVIL project-sprint 2026",
     "note": "MRC.exe initiated 83 seconds before dump timestamp. Tool identity unconfirmed — VB6, no-ASLR, from non-standard path."
   },
   "subject": {
@@ -33,7 +33,7 @@
       "acquisition_hash": "sha256:130b25aa9b1cf7cb2da2b4be3df9f3982f0d75d180666ad015d09fbc0c1e0702",
       "acquisition_timestamp": "2020-11-16T02:32:38Z",
       "write_blocker_used": false,
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "timestamp": "2020-11-16T02:31:15Z",
       "metadata": {
         "pid": 29440,
@@ -69,7 +69,7 @@
       "acquisition_hash": "sha256:91b55088fff3241334380e64fe6a81ded023f214f630bebcc3f60dcac56e0a29",
       "acquisition_timestamp": "2020-11-16T02:32:38Z",
       "write_blocker_used": false,
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "timestamp": "2020-11-16T02:32:38Z",
       "metadata": {
         "pid": 8312,
@@ -100,7 +100,7 @@
       "acquisition_hash": "sha256:8266c96ce13fa8b9a19268b27ba06da9da73cda033aad0e130d3888fd3440377",
       "acquisition_timestamp": "2020-11-16T02:32:38Z",
       "write_blocker_used": false,
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "timestamp": "2020-11-16T02:33:38Z",
       "metadata": {
         "pid": 24920,
@@ -134,7 +134,7 @@
       "acquisition_hash": "sha256:a6038c17ab7461408657408d5836f75d46fdd1e1e96de44692c004504e5e923c",
       "acquisition_timestamp": "2020-11-16T02:32:38Z",
       "write_blocker_used": false,
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "timestamp": "2020-11-16T02:32:38Z",
       "metadata": {
         "cloud_processes": [

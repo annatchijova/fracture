@@ -92,7 +92,7 @@ _DEFAULT_CASES = [
 _BANNER = """
 ╔══════════════════════════════════════════════════════════════════════════╗
 ║         VIGÍA — Forensic Intentionality Analysis Suite                   ║
-║         EBS v1 | SANS FIND EVIL Hackathon 2026                           ║
+║         EBS v1 | SANS FIND EVIL project-sprint 2026                           ║
 ║         C3 Multi-Agent Validation | Daubert-Grade Evidence               ║
 ╚══════════════════════════════════════════════════════════════════════════╝
 """

@@ -2,7 +2,7 @@
 """
 vigia/tests/test_adversarial_suite.py
 
-Suite mínima de Red Team para validar VIGÍA antes de la hackathon.
+Suite mínima de Red Team para validar VIGÍA antes de la project-sprint.
 5 payloads diseñados para explotar las vulnerabilidades que ya conocemos.
 
 Ejecución:

@@ -37,7 +37,7 @@ Diseño Daubert:
     - Hash del propio script impreso para trazabilidad forense
 
 ─────────────────────────────────────────────────────────────────────────────
-VIGÍA SANS FIND EVIL Hackathon 2026 — Auditoría Estática
+VIGÍA SANS FIND EVIL project-sprint 2026 — Auditoría Estática
 ─────────────────────────────────────────────────────────────────────────────
 """
 from __future__ import annotations

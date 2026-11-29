@@ -218,7 +218,7 @@ This table is duplicated from P2 SPEC §16 for consistency. The two sources MUST
 ## 8. Contact / Governance
 
 **VIGÍA AI Collective**
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 Open source — available for independent forensic audit
 
 *"Authenticity arises from transparency, not from secrets."*

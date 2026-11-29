@@ -446,7 +446,7 @@ properties relevant to Daubert admissibility:
     engine, with posterior trust values ranging from 0.85 to 0.9757.
 
 (c) PEER REVIEW: The VIGIA scoring methodology has been submitted for
-    evaluation at the SANS FIND EVIL Hackathon 2026. The theoretical
+    evaluation at the SANS FIND EVIL project-sprint 2026. The theoretical
     framework (Peircean semiotics applied to digital forensics) extends
     published academic work in forensic pragmatics.
 
@@ -577,7 +577,7 @@ Respectfully submitted,
 
 VIGIA Autonomous Forensic Investigation Agent
 Claude Code / Anthropic API — Opus 4.6
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 Apache License 2.0
 
 ---

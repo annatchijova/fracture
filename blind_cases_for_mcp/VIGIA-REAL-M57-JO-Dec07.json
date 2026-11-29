@@ -22,7 +22,7 @@
         "acquisition_hash": "sha256:m57_jo_2009-12-07_ram_image_pslist_python_anomaly",
         "acquisition_timestamp": "2009-12-07T16:54:31Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026 / M57-Patents-DigitalCorpora"
+        "examiner_id": "SANS_project-sprint_2026 / M57-Patents-DigitalCorpora"
       }
     },
     {
@@ -42,7 +42,7 @@
         "acquisition_hash": "sha256:m57_jo_2009-12-07_ram_image_pslist_msimn_firefox",
         "acquisition_timestamp": "2009-12-07T16:53:00Z",
         "write_blocker_used": false,
-        "examiner_id": "SANS_HACKATHON_2026 / M57-Patents-DigitalCorpora"
+        "examiner_id": "SANS_project-sprint_2026 / M57-Patents-DigitalCorpora"
       }
     }
   ]

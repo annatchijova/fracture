@@ -64,4 +64,4 @@ KNOWN LIMITATIONS
 - CAIE 0.2075 below threshold — justified by functional chain + scale analysis
 
 ---
-VIGIA v2.0 / Claude Code + MCP / SANS FIND EVIL Hackathon 2026
+VIGIA v2.0 / Claude Code + MCP / SANS FIND EVIL project-sprint 2026

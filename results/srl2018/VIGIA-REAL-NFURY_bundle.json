@@ -18,7 +18,7 @@
     "disk_md5": "a98416e60bb81f57cb99125ec41bfe4c",
     "disk_sha1": "829553fd43bbd6d69c85d8285b83410ac679b066",
     "examiner": "SANS FOR508",
-    "source_dataset": "SANS FIND EVIL Hackathon 2026 \u2014 Rob T. Lee corpus / FOR508"
+    "source_dataset": "SANS FIND EVIL project-sprint 2026 \u2014 Rob T. Lee corpus / FOR508"
   },
   "overall_verdict": "SUSPICION",
   "overall_confidence": "MEDIUM",

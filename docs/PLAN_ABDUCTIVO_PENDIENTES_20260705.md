@@ -121,7 +121,7 @@ validador causa los FP/FN" ya refutada en AUDITORIA_MOTOR_SIN_LABEL — es
 higiene, no causa raíz). Completar metadata por lotes; es también precondición
 práctica del dataset de calibración de la Tanda C.
 
-### Grupo E — Track teórico (WHAT_IS_NEXT, post-hackathon)
+### Grupo E — Track teórico (WHAT_IS_NEXT, post-project-sprint)
 
 Aliseda (formalizar `resolve(ccs, risk, epsilon)` como función de selección) →
 Magnani (nota detectores manipulativos) → Nishida (verificar fuentes).

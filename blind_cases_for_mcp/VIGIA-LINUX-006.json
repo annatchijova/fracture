@@ -140,14 +140,14 @@
   "source_dataset": "Huntress Linux Incident — OpenAI Codex Twist, April 2025",
   "source_origin": "public_incident_report",
   "source_url": "https://www.huntress.com/blog/codex-part-one",
-  "notes": "POST-HACKATHON — Linux corpus expansion. Actor A isolated from multi-actor incident. Key differentiator vs Actor B (LINUX-007): low sophistication (single persistence, no anti-forensics, no credential theft). The Codex interference artifact (linux006_04) tests VIGÍA's ability to separate legitimate AI-generated noise from attacker signals.",
+  "notes": "POST-project-sprint — Linux corpus expansion. Actor A isolated from multi-actor incident. Key differentiator vs Actor B (LINUX-007): low sophistication (single persistence, no anti-forensics, no credential theft). The Codex interference artifact (linux006_04) tests VIGÍA's ability to separate legitimate AI-generated noise from attacker signals.",
   "_consolidation": {
     "consolidated_at": "2026-06-26T00:00:00Z",
     "parser_version": "2.4",
     "schema_version": "1.1",
     "source_file": "VIGIA-LINUX-CORPUS.json",
     "source_origin": "public_incident_report",
-    "corpus_tag": "POST-HACKATHON"
+    "corpus_tag": "POST-project-sprint"
   },
   "signals": [
     {

@@ -29,7 +29,7 @@ Limitations marked **[DESIGN DECISION]** are intentional behaviors that could
 theoretically be changed but were chosen deliberately with documented rationale.
 
 Limitations marked **[FIX DESIGNED]** have a documented fix but the fix has not
-yet been deployed to the main codebase. Application is deferred post-hackathon.
+yet been deployed to the main codebase. Application is deferred post-project-sprint.
 
 ---
 
@@ -572,7 +572,7 @@ execution log with 6 timestamped events is available at
 `results/srl2018/VIGIA-REAL-SRL-DMZ-FTP_amicus_curiae.md` provides the complete
 tool call table for the Claude Code investigation.
 
-**Post-hackathon fix:** Wire the HMAC audit logger into the MCP tool execution
+**Post-project-sprint fix:** Wire the HMAC audit logger into the MCP tool execution
 pipeline for Mode 2.
 
 ---
@@ -587,7 +587,7 @@ MALICE/INTENT findings have `devil_advocate` populated in EBS-format bundles
 enforcement is via CLAUDE.md instructions only — no code path prevents an agent
 from emitting MALICE with empty `devil_advocate` in that mode.
 
-**Post-hackathon fix:** Add a bundle schema validator that runs before Claude Code
+**Post-project-sprint fix:** Add a bundle schema validator that runs before Claude Code
 mode bundle serialization, enforcing the same R6 check programmatically.
 
 ---
@@ -944,7 +944,7 @@ example (N=1/2) lives in "Accuracy by Mode", not here.*
 
 ---
 
-*VIGÍA — SANS FIND EVIL Hackathon 2026*
+*VIGÍA — SANS FIND EVIL project-sprint 2026*
 *Author: Anna Tchijova | AI Collective: Claude, Kimi, Gemini, DeepSeek, Qwen, Grok, ChatGPT*
 *License: Apache 2.0 | Repository: github.com/annatchijova/vigia-intent-analysis*
 
@@ -952,7 +952,7 @@ example (N=1/2) lives in "Accuracy by Mode", not here.*
 
 ### L-026 — Devil's Advocate Generator Wired In; 1 Pre-Fix Corpus Bundle Flagged by Stricter Verifier
 
-**Status:** RESOLVED (generation gap) / DOCUMENTED (legacy bundle exception). Fixed 2026-06-19, POST HACKATHON.
+**Status:** RESOLVED (generation gap) / DOCUMENTED (legacy bundle exception). Fixed 2026-06-19, POST project-sprint.
 
 **What was broken:**
 `devil_advocate` in `caie_analysis` was only ever populated when a human curator
@@ -964,7 +964,7 @@ unimplemented stub (`return ""`). The verifier (`forensics/verify_ebs_v1.py`)
 only checked for an empty string and did not treat absence as a blocking
 failure for `conformity_level == 3`.
 
-**Fix applied (POST HACKATHON, 2026-06-19):**
+**Fix applied (POST project-sprint, 2026-06-19):**
 - `vigia/core/devil_advocate_gen.py` (new): deterministic composer, no LLM in
   the path. Uses `missing_signals` from `CasePatternResult` when reachable;
   falls back to an explicit, honest statement otherwise — today, both sealing
@@ -992,7 +992,7 @@ correctly report a CRITICAL R7 failure.** This is the verifier doing its job
 on a bundle sealed under an earlier, less strict version of the same check —
 not a regression. The file predates this fix and has not yet been
 regenerated. Every other bundle in the repository, including the entire
-submitted hackathon corpus, was unaffected.
+deliverted project-sprint corpus, was unaffected.
 
 **Follow-up (not yet done):**
 1. Regenerate `VIGIA-REAL-SRL-DMZ-FTP_bundle.json` with the current pipeline.
@@ -1077,7 +1077,7 @@ to the real file.
 
 ## L-027 — AbductiveIntentEngine Call Site Used Wrong Signature Since Birth
 
-**Affects:** `vigia/pipeline/pipeline.py::run_full()` | **Status:** **[DESIGNED]** 2026-06-22, POST HACKATHON — import path resolved; semantic integration pending
+**Affects:** `vigia/pipeline/pipeline.py::run_full()` | **Status:** **[DESIGNED]** 2026-06-22, POST project-sprint — import path resolved; semantic integration pending
 
 **Description:** `VigiaPipeline.run_full()` called `AbductiveIntentEngine().infer(posterior=, signals=, evidence_graph=, vision_metadata=)` — a signature that exists in none of the three extant copies of the class. All copies define `infer_habit(artifacts, phase)` (or `infer(artifacts, phase)` in the root copy). The result was also treated as a `dict` via `.get()`, but all copies return `AbductiveResult` (dataclass). The call always raised `AttributeError: 'AbductiveIntentEngine' object has no attribute 'infer'`, caught by the surrounding `try/except`, falling back to `consistency_score=1.0`.
 
@@ -1087,7 +1087,7 @@ to the real file.
 
 **Secondary effect of the bug:** `consistency_score` was hardcoded to `1.0` on every call, which suppressed the Disonancia Semántica (semantic dissonance) rule — its name in code (`posterior > 0.7 and consistency_score < 0.5 → ABSTAIN`). Any case routed through `VigiaPipeline` (not the submission path) would never trigger ABSTAIN via this gate.
 
-**Fix applied (POST HACKATHON, 2026-06-22):**
+**Fix applied (POST project-sprint, 2026-06-22):**
 
 1. **Canonical engine created:** `vigia/inference/abductive_intent_engine.py` — merged from `vigia/core/` as base, which had: (a) `H_XF_001` fix for EXFILTRATION hypothesis ID collision, (b) DAUBERT comments on `cost`/`coverage_score` fields, (c) 3-tuple Ockham sort key `(cost, -coverage, len(required_artifacts))`. Only change from base: import fixed from bare `from visible_variables import` → `from vigia.tools.visible_variables import`.
 
@@ -1147,7 +1147,7 @@ For agent bundles, use the SHA-256 verification printed by the agent:
 
 ## L-028 — Golden Rule LOG_VS_MEMORY Requires metadata["verdict"] Convention
 
-**Affects:** `vigia/tools/caie.py::detect_fractures()` | **Status:** [RESOLVED] 2026-06-24, POST HACKATHON — commit 588956b
+**Affects:** `vigia/tools/caie.py::detect_fractures()` | **Status:** [RESOLVED] 2026-06-24, POST project-sprint — commit 588956b
 
 **Description:** The `LOG_VS_MEMORY` Golden Rule (structural fracture that forces `MALICE` regardless of probabilistic score) only fires when artifacts carry explicit `metadata["verdict"]` fields. When artifacts are built without this convention (direct `Artifact()` construction, upstream tools that don't emit `verdict` for negative findings), the rule does not engage and the case falls through to pure Noisy-OR probabilistic fusion. In this path, a high-spoofability log artifact (spoofability=0.85) can have its contribution depressed enough that the final verdict collapses to `NOISE`, even when containing a high-severity IoC (e.g., connection to a known C2 IP).
 
@@ -1326,7 +1326,7 @@ acquisition.
 
 ## L-051 — Formal Specification of Arbitration Contract Between Probabilistic Inference and Structural Contradiction Reasoning
 
-**Status:** [OPEN] 2026-06-25, POST HACKATHON — design gap, not implementation bug
+**Status:** [OPEN] 2026-06-25, POST project-sprint — design gap, not implementation bug
 
 **Numbering note (2026-07-08):** this entry originally shared the ID L-029 with
 the unrelated DARVO false-flag finding (`DARVO_FALSE_FLAG_VICTIM_SIGNAL_DILUTION`,
@@ -1394,7 +1394,7 @@ design question)
 
 ## L-030 — Two Distinct Bundle Sealing Paths Produce Incomparable bundle_hash Values
 
-**Status:** [DOCUMENTED] 2026-06-26, POST HACKATHON — architectural distinction, not a bug
+**Status:** [DOCUMENTED] 2026-06-26, POST project-sprint — architectural distinction, not a bug
 
 **Description:**
 
@@ -1431,14 +1431,14 @@ applies without reading the full bundle structure.
 The fix, when desired, is to add a `bundle_type` discriminator field to both
 schemas so consumers can distinguish them unambiguously.
 
-**See also:** #8 from the post-hackathon coverage report (CLI vs API hash
+**See also:** #8 from the post-project-sprint coverage report (CLI vs API hash
 divergence, confirmed 2026-06-23).
 
 ---
 
 ## L-031 — EBS_V1_VERIFY_INCOMPATIBLE_WITH_FALLBACK_BUNDLES
 
-**Status:** [DOCUMENTED] 2026-06-28, POST HACKATHON — architectural mismatch, not a bug
+**Status:** [DOCUMENTED] 2026-06-28, POST project-sprint — architectural mismatch, not a bug
 
 **Severity:** MEDIUM
 **Mode affected:** Agent fallback (deterministic, no LLM)
@@ -1478,7 +1478,7 @@ vs. canonical EBS v1 schema).
 
 ## L-032 — False Negative: Agent Fallback on Raw Windows Disk Evidence (E01) [RESOLVED]
 
-**Status:** [RESOLVED] — B-032 fixed. Originally [FIX DESIGNED] 2026-06-29, POST HACKATHON.
+**Status:** [RESOLVED] — B-032 fixed. Originally [FIX DESIGNED] 2026-06-29, POST project-sprint.
 **Severity:** P1
 **Mode affected:** Autonomous agent fallback (`vigia_agent.py`) — raw Windows disk evidence
 **Discovered:** 2026-06-29 | Case: `VIGIA-MAGNET-2022-WINDOWS`
@@ -1519,7 +1519,7 @@ raw Windows disk evidence. With B-032 deployed, agent fallback correctly parses 
 
 ## L-033 — Gamma Calibration Suppresses High-Confidence Event Log Signals (FN Risk)
 
-**Status:** [DESIGN DECISION — under review] 2026-06-29, POST HACKATHON
+**Status:** [DESIGN DECISION — under review] 2026-06-29, POST project-sprint
 **Severity:** P2
 **Mode affected:** All modes — `apply_artifact_reliability()` in scoring pipeline
 **Discovered:** 2026-06-29 | Case: `VIGIA-MAGNET-2022-WINDOWS`
@@ -1977,7 +1977,7 @@ cleanup away from breaking Modes 2 and 5 silently.
 
 ## L-046 — Scorer Non-Monotonicity: Inculpatory Evidence Could Lower the Score [RESOLVED]
 
-**Affects:** `vigia_scorer.py` | **Status:** [RESOLVED] 2026-07-07, POST HACKATHON —
+**Affects:** `vigia_scorer.py` | **Status:** [RESOLVED] 2026-07-07, POST project-sprint —
 commits `433d61a` (audit), `f85f171` (fixes), `1d84c84` (doctrine). Tracked as **B-081**.
 **Severity:** P1
 **Document:** `docs/REDTEAM_ROUND2_MONOTONICITY.md`
@@ -2016,7 +2016,7 @@ fixed. This is documented as a doctrine decision, not a metric massage.
 ## L-047 — Bundle Canonicalization v1 Type Collisions (Canon v2) [RESOLVED]
 
 **Affects:** `vigia/core/canonicalize.py`, seal/verify path | **Status:** [RESOLVED]
-2026-07-07, POST HACKATHON — commit `b981803` (R3-2). Tracked as **B-082**.
+2026-07-07, POST project-sprint — commit `b981803` (R3-2). Tracked as **B-082**.
 **Severity:** P1 — seal integrity
 **Document:** `docs/REDTEAM_ROUND3_EMERGENT.md`
 
@@ -2055,7 +2055,7 @@ sealed evidence.
 ## L-048 — Tool-Log Chain Tail Truncation Invisible Without an External Anchor (chain_tip_sha256) [RESOLVED]
 
 **Affects:** `vigia/core/tool_log_chain.py`, `verify_tool_log.py` |
-**Status:** [RESOLVED] 2026-07-07, POST HACKATHON — commit `0d5abc2` (R3-5).
+**Status:** [RESOLVED] 2026-07-07, POST project-sprint — commit `0d5abc2` (R3-5).
 **Severity:** Low–Medium
 **Document:** `docs/REDTEAM_ROUND3_EMERGENT.md`
 
@@ -2092,7 +2092,7 @@ silently amputated does not meet chain-of-custody completeness under Daubert.
 ## L-049 — Spoofable-Type Flood Saturates the Composite to MALICE [DOCUMENTED]
 
 **Affects:** `vigia_scorer.py::_vigia_score` composite, B-068 corroboration gate |
-**Status:** [DOCUMENTED] 2026-07-07, POST HACKATHON — recorded for a calibration-doctrine
+**Status:** [DOCUMENTED] 2026-07-07, POST project-sprint — recorded for a calibration-doctrine
 decision, deliberately **not** silently patched. Tracked as **R4-3**.
 **Severity:** Medium — invariant/semantic
 **Document:** `docs/REDTEAM_ROUND4_BOUNDARIES.md`
@@ -2164,7 +2164,7 @@ B-092 and `docs/MACOS_MODULES_DESIGN.md` §9.1-b.
 ## L-050 — Non-Finite (NaN / ±inf) Silently Admitted as Maximum-Severity Signal [RESOLVED]
 
 **Affects:** `vigia/core/ebs_v1.py`, `vigia/core/signal_contract.py` (`SignalOutput`) |
-**Status:** [RESOLVED] 2026-07-07, POST HACKATHON — commit `15e858d`. Tracked as
+**Status:** [RESOLVED] 2026-07-07, POST project-sprint — commit `15e858d`. Tracked as
 **B-083 / B-083b** (from the P0-001 `float()` census, `docs/AUDIT_P0001_FLOAT_CENSUS.md`).
 **Severity:** P2 → security-relevant (silent maximum-severity injection)
 
@@ -3372,7 +3372,7 @@ now guarded). Full suite after the change: 2138 passed, 0 failed.
 
 **Affects:** `vigia_scorer.py::_vigia_score`, B-068 corroboration gate (R4-3 v2),
 cross-domain branch |
-**Status:** [OPEN] 2026-08-09, POST HACKATHON — calibration-doctrine question,
+**Status:** [OPEN] 2026-08-09, POST project-sprint — calibration-doctrine question,
 deliberately **not** silently patched (same posture as L-049). Refinement of the
 B-092 residual ("a D3+D4 mix still opens the cross-domain branch").
 **Severity:** Medium — invariant/semantic (verdict-path)
@@ -3452,7 +3452,7 @@ the measured behavior so a future recalibration is deliberate and visible; they 
 ## L-072 — `semantic_role` is a DECLARED input with verdict authority; a label alone neutralizes MALICE [OPEN]
 
 **Affects:** `vigia_scorer.py::_vigia_score` (D1 exculpatory/Eco block) |
-**Status:** [OPEN] 2026-08-09, POST HACKATHON — doctrine decision pending. Sibling
+**Status:** [OPEN] 2026-08-09, POST project-sprint — doctrine decision pending. Sibling
 of L-065 (declared chain length) and L-070 (case-JSON fields carrying verdict
 authority). **Extends L-054**, whose protective rationale does not cover this path.
 **Severity:** Medium-High — verdict-path, false-negative direction

@@ -219,14 +219,14 @@
   "source_dataset": "Huntress Linux Incident — OpenAI Codex Twist, April 2025",
   "source_origin": "public_incident_report",
   "source_url": "https://www.huntress.com/blog/codex-part-two",
-  "notes": "POST-HACKATHON — Linux corpus expansion. Actor B/C isolated from multi-actor incident. Key differentiators vs Actor A (LINUX-006): 8 persistence mechanisms vs 1, credential exfiltration, multi-node C2, revenue diversification, reinfection capability. The reinfection artifact (linux007_05) is forensically decisive: same infrastructure, same vector, same vulnerability — confirms attribution and intent.",
+  "notes": "POST-project-sprint — Linux corpus expansion. Actor B/C isolated from multi-actor incident. Key differentiators vs Actor A (LINUX-006): 8 persistence mechanisms vs 1, credential exfiltration, multi-node C2, revenue diversification, reinfection capability. The reinfection artifact (linux007_05) is forensically decisive: same infrastructure, same vector, same vulnerability — confirms attribution and intent.",
   "_consolidation": {
     "consolidated_at": "2026-06-26T00:00:00Z",
     "parser_version": "2.4",
     "schema_version": "1.1",
     "source_file": "VIGIA-LINUX-CORPUS.json",
     "source_origin": "public_incident_report",
-    "corpus_tag": "POST-HACKATHON"
+    "corpus_tag": "POST-project-sprint"
   },
   "signals": [
     {

@@ -27,7 +27,7 @@
         "Acquisition date 2018-09-06 (one day before final snapshot) suggests this was a late-stage compromise — attacker reached endpoint objective after months of server operations",
         "LOTL on workstation vs servers: workstation LOTL is more targeted — server LOTL is infrastructure, workstation LOTL indicates specific user data or credential objective"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -40,7 +40,7 @@
         "Only 1 of 6 analyzed workstations compromised — targeted compromise, not broad endpoint spray. Attacker had specific knowledge of this workstation's value",
         "Injection count (24) is disproportionate to LOTL count (2) — attacker deployed full payload with broad persistence but operated quietly (2 active LOTL only)"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "base-memory.img — Volatility3 2.28.0 — vigia_agent.py"
     },
     {
@@ -53,7 +53,7 @@
         "RDP lateral movement from RD-04 to WKSTN04 using rsydow-a or cbarton-a credentials (both found on RD-02) — domain admin credentials used for final pivot to user endpoint",
         "24 injections + quiet LOTL: attacker in data collection mode on workstation — exfiltration or credential harvesting occurring silently while maintaining low network noise"
       ],
-      "examiner_id": "SANS_HACKATHON_2026",
+      "examiner_id": "SANS_project-sprint_2026",
       "source_tool": "Corpus cross-analysis — RD-02 PowerShell transcripts + vol3 multi-host comparison"
     }
   ],

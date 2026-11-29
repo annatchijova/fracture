@@ -24,7 +24,7 @@ from pathlib import Path
 REPO = Path(__file__).parent
 os.environ.setdefault("VIGIA_EVIDENCE_DIR", str(REPO / "evidence"))
 os.environ.setdefault("VIGIA_LLM_BACKEND",  "anthropic")
-os.environ.setdefault("VIGIA_HMAC_KEY",     "vigia-hackathon-2026-sans")
+os.environ.setdefault("VIGIA_HMAC_KEY",     "vigia-project-sprint-2026-sans")
 os.environ.setdefault(
     "VIGIA_SYSTEM_PROMPT_PATH",
     str(REPO / "vigia/data/system_prompt_peirce_EN.md"),

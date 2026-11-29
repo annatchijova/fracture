@@ -28,12 +28,12 @@ But that's 4 definitions per term. 10 terms × 4 short definitions = maybe 120 w
 Let's refine the main texts to be slightly more descriptive but still under ~60 words each.
 
 EN:
-`vigia_scorer.py` constitutes a deterministic forensic scoring submodule of the VIGÍA suite. It evaluates digital artifact intentionality through strict rule-based logic, yielding reproducible metrics for incident response. Developed for the SANS FIND EVIL Hackathon 2026, it is a candidate for integration into the SANS SIFT Workstation. Licensed under the Apache License, Version 2.0.
+`vigia_scorer.py` constitutes a deterministic forensic scoring submodule of the VIGÍA suite. It evaluates digital artifact intentionality through strict rule-based logic, yielding reproducible metrics for incident response. Developed for the SANS FIND EVIL project-sprint 2026, it is a candidate for integration into the SANS SIFT Workstation. Licensed under the Apache License, Version 2.0.
 
 (~49 words)
 
 ES:
-`vigia_scorer.py` constituye un submódulo forense de puntuación determinista del conjunto VIGÍA. Evalúa la intencionalidad de artefactos digitales mediante lógica estricta basada en reglas, produciendo métricas reproducibles para respuesta a incidentes. Desarrollado para el SANS FIND EVIL Hackathon 2026, es candidato a integrarse en SANS SIFT Workstation. Apache License, Version 2.0.
+`vigia_scorer.py` constituye un submódulo forense de puntuación determinista del conjunto VIGÍA. Evalúa la intencionalidad de artefactos digitales mediante lógica estricta basada en reglas, produciendo métricas reproducibles para respuesta a incidentes. Desarrollado para el SANS FIND EVIL project-sprint 2026, es candidato a integrarse en SANS SIFT Workstation. Apache License, Version 2.0.
 
 (~48 words)
 
@@ -66,7 +66,7 @@ Let's select 10 relevant terms:
 4. Rule-based evaluation (method)
 5. Incident response (use case)
 6. Reproducible metric (output property)
-7. Hackathon candidate (development context) - maybe "Hackathon build"?
+7. project-sprint candidate (development context) - maybe "project-sprint build"?
 8. SIFT Workstation (integration target)
 9. Apache 2.0 License (legal)
 10. VIGÍA suite (project)
@@ -85,7 +85,7 @@ Let's draft them concisely.
 
 6. **Reproducible metric / Métrica reproducible / Воспроизводимая метрика / 可复现指标** — Quantitative result identically obtainable across repeated analyses. / Resultado cuantitativo idénticamente obtenible en análisis repetidos. / Количественный результат, идентичный при повторных анализах. / 在重复分析中可获得相同数值的量化结果。
 
-7. **Hackathon build / Compilación hackathon / Хакатонская сборка / 黑客松版本** — Rapid prototype developed within a competitive coding event. / Prototipo rápido desarrollado en un evento competitivo de programación. / Быстрый прототип, созданный в рамках соревновательного мероприятия. / 在竞争性编程活动中开发的快速原型。
+7. **project-sprint build / Compilación project-sprint / Хакатонская сборка / 黑客松版本** — Rapid prototype developed within a competitive coding event. / Prototipo rápido desarrollado en un evento competitivo de programación. / Быстрый прототип, созданный в рамках соревновательного мероприятия. / 在竞争性编程活动中开发的快速原型。
 
 8. **SIFT Workstation / Estación SIFT / Рабочая станция SIFT / SIFT 工作站** — SANS-recognized Linux distribution for digital forensics. / Distribución Linux reconocida por SANS para forense digital. / Linux-дистрибутив от SANS для цифровой криминалистики. / SANS 认可的数字取证 Linux 发行版。
 
@@ -117,7 +117,7 @@ Terms:
 4. Rule-based evaluation / Evaluación basada en reglas / Правиловая оценка / 规则评估 — Logic governed by explicit conditions. / Lógica gobernada por condiciones explícitas. / Логика на основе явных условий. / 由显式条件控制的逻辑。
 5. Incident response / Respuesta a incidentes / Реагирование на инциденты / 事件响应 — Structured breach management process. / Proceso estructurado de gestión de brechas. / Структурированный процесс устранения нарушений. / 管理安全漏洞的结构化流程。
 6. Reproducible metric / Métrica reproducible / Воспроизводимая метрика / 可复现指标 — Identical result across repeated analyses. / Resultado idéntico en análisis repetidos. / Идентичный результат при повторных анализах. / 重复分析中一致的结果。
-7. Hackathon prototype / Prototipo hackathon / Хакатонский прототип / 黑客松原型 — Rapid competitive-event development. / Desarrollo rápido en evento competitivo. / Быстрая разработка в соревновательных условиях. / 在竞争性活动中快速开发的产物。
+7. project-sprint prototype / Prototipo project-sprint / Хакатонский прототип / 黑客松原型 — Rapid competitive-event development. / Desarrollo rápido en evento competitivo. / Быстрая разработка в соревновательных условиях. / 在竞争性活动中快速开发的产物。
 8. SIFT Workstation / Estación SIFT / Рабочая станция SIFT / SIFT 工作站 — SANS forensic Linux distribution. / Distribución Linux forense de SANS. / Linux-дистрибутив SANS для криминалистики. / SANS 取证 Linux 发行版。
 9. Apache 2.0 License / Licencia Apache 2.0 / Лицензия Apache 2.0 / Apache 2.0 许可证 — Permissive open-source copyright. / Copyright de código abierto permisivo. / Разрешительная лицензия открытого ПО. / 宽松的开源版权许可。
 10. VIGÍA suite / Conjunto VIGÍA / Набор VIGÍA / VIGÍA 套件 — Forensic intentionality analysis platform. / Plataforma de análisis de intencionalidad forense. / Платформа анализа судебной интенциональности. / 取证意图性分析平台。
@@ -154,10 +154,10 @@ So Chinese glossary definitions average maybe 8 characters. English ~5 words. Sp
 
 Maybe reduce main text slightly.
 
-EN: `vigia_scorer.py` is a deterministic forensic scoring submodule of the VIGÍA suite. It evaluates digital artifact intentionality through strict rule-based logic, yielding reproducible metrics for incident response. Developed for the SANS FIND EVIL Hackathon 2026, it is a candidate for SANS SIFT Workstation integration. Apache License, Version 2.0.
+EN: `vigia_scorer.py` is a deterministic forensic scoring submodule of the VIGÍA suite. It evaluates digital artifact intentionality through strict rule-based logic, yielding reproducible metrics for incident response. Developed for the SANS FIND EVIL project-sprint 2026, it is a candidate for SANS SIFT Workstation integration. Apache License, Version 2.0.
 Count: 48 words.
 
-ES: `vigia_scorer.py` es un submódulo forense de puntuación determinista del conjunto VIGÍA. Evalúa la intencionalidad de artefactos digitales mediante lógica estricta basada en reglas, produciendo métricas reproducibles para respuesta a incidentes. Desarrollado para el SANS FIND EVIL Hackathon 2026, candidato a integrarse en SANS SIFT Workstation. Apache License, Version 2.0.
+ES: `vigia_scorer.py` es un submódulo forense de puntuación determinista del conjunto VIGÍA. Evalúa la intencionalidad de artefactos digitales mediante lógica estricta basada en reglas, produciendo métricas reproducibles para respuesta a incidentes. Desarrollado para el SANS FIND EVIL project-sprint 2026, candidato a integrarse en SANS SIFT Workstation. Apache License, Version 2.0.
 Count: 47 words.
 
 RU: `vigia_scorer.py` — детерминистический судебный подмодуль оценивания набора VIGÍA. Оценивает интенциональность цифровых артефактов посредством строгой правиловой логики, формируя воспроизводимые метрики реагирования на инциденты. Разработан для хакатона SANS FIND EVIL 2026, кандидат на интеграцию в SANS SIFT Workstation. Apache License, Version 2.0.
@@ -190,7 +190,7 @@ EN 3, ES 5, RU 3, ZH 7. Total ~18.
 6. **Reproducible metric / Métrica reproducible / Воспроизводимая метрика / 可复现指标** — Identical result across analyses. / Resultado idéntico entre análisis. / Идентичный результат в анализах. / 分析中一致的结果。
 EN 4, ES 4, RU 4, ZH 7. Total ~19.
 
-7. **Hackathon prototype / Prototipo hackathon / Хакатонский прототип / 黑客松原型** — Rapid competitive-event build. / Desarrollo rápido en evento competitivo. / Быстрая сборка на соревновании. / 竞赛活动中的快速构建。
+7. **project-sprint prototype / Prototipo project-sprint / Хакатонский прототип / 黑客松原型** — Rapid competitive-event build. / Desarrollo rápido en evento competitivo. / Быстрая сборка на соревновании. / 竞赛活动中的快速构建。
 EN 3, ES 6, RU 4, ZH 9. Total ~22.
 
 8. **SIFT Workstation / Estación SIFT / Рабочая станция SIFT / SIFT 工作站** — SANS forensic Linux distribution. / Distribución Linux forense de SANS. / Форензический Linux-дистрибутив SANS. / SANS 取证 Linux 发行版。

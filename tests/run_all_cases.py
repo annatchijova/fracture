@@ -10,7 +10,7 @@ Usage:
     python tests/run_all_cases.py --cases-dir data/cases --filter VIGIA-REAL
     python tests/run_all_cases.py --cases-dir data/cases --filter VIGIA-BREAK
 
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 """
 from __future__ import annotations
 import json
@@ -91,7 +91,7 @@ def main():
 
     print(f"\n{BLD}{'=' * 72}{RST}")
     print(f"{BLD}  VIGÍA — FULL FORENSIC SUITE  ({len(case_files)} files){RST}")
-    print(f"{BLD}  SANS FIND EVIL Hackathon 2026{RST}")
+    print(f"{BLD}  SANS FIND EVIL project-sprint 2026{RST}")
     if args.filter_str:
         print(f"{BLD}  Filter: {args.filter_str}{RST}")
     print(f"{'=' * 72}\n")

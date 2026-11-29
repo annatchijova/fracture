@@ -380,4 +380,4 @@ TOKEN USAGE:
 
 *Case VIGIA-REAL-008 | Volatility Cridex Banking Trojan | CON LLM*
 *Investigator: VIGIA (Claude Code / claude-sonnet-4-6) CON LLM*
-*SANS FIND EVIL Hackathon 2026*
+*SANS FIND EVIL project-sprint 2026*

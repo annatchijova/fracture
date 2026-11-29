@@ -40,7 +40,7 @@ ENGLISH:
 
 ESPAÑOL:
 - What Is This Module? -> "¿Qué es este módulo?"
-  Explain it's a script de demostración para el jurado del SANS FIND EVIL Hackathon 2026. Orquesta el procesamiento de evidencia digital.
+  Explain it's a script de demostración para el jurado del SANS FIND EVIL project-sprint 2026. Orquesta el procesamiento de evidencia digital.
 - Key concepts table with Spanish terms.
   | Término | Función | Analogía |
   |---|---|---|

@@ -1174,7 +1174,7 @@ counterfactual ceiling UNKNOWN 130 -> 127. `detect_phase` still has zero
 production callers. Documentation aligned: addendum in
 `KNOWN_LIMITATIONS.md` L-027 (the mapping-table plan is now subordinate
 to the measurement) and a currency note in `WHAT_IS_NEXT.md` (the POST
-HACKATHON rule retirement is now reflected there).
+project-sprint rule retirement is now reflected there).
 
 ### Update 2026-08-27 (quinquies) — adversarial review of the session's full diff: 6 findings, all execution-verified and fixed
 

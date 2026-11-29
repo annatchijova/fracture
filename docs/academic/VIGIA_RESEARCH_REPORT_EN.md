@@ -51,7 +51,7 @@ VIGÍA measures **spoofability** — how easy each evidence type is to fake. IP 
 
 ### 1.3 Development Context
 
-VIGÍA was built for the **SANS FIND EVIL Hackathon 2026**, the first autonomous-agent DFIR hackathon, with 4,178+ participants and $22,000 USD in prizes [^40^][^41^]. The challenge: turn **Protocol SIFT** — Rob T. Lee's initiative to connect LLMs to 500+ forensic tools via Anthropic's **MCP** (*Model Context Protocol*) [^55^] — into an autonomous DFIR agent capable of thinking like a senior analyst and self-correcting [^41^].
+VIGÍA was built for the **SANS FIND EVIL project-sprint 2026**, the first autonomous-agent DFIR project-sprint, with 4,178+ participants and $22,000 USD in prizes [^40^][^41^]. The challenge: turn **Protocol SIFT** — Rob T. Lee's initiative to connect LLMs to 500+ forensic tools via Anthropic's **MCP** (*Model Context Protocol*) [^55^] — into an autonomous DFIR agent capable of thinking like a senior analyst and self-correcting [^41^].
 
 The project was led by **Anna Tchijova**, a professional cook of Russian origin living in Argentina with no formal IT training, who orchestrated an **AI Collective** of 7 LLMs with specialized roles: Claude (integration), Gemini (IoI theoretical framework), Kimi (forensic systems), DeepSeek (security audit), Qwen (hardening), Grok (scoring architecture), and ChatGPT (adversarial red team) [^222^][^225^]. Development followed cycles of debate, code writing, and competitive auditing between models [^225^].
 
@@ -614,9 +614,9 @@ VIGÍA operates under **Apache 2.0** with a two-layer governance system: the leg
 
 #### 8.3.3 Frozen P2 Status and Future Directions
 
-The `WHAT_IS_NEXT.md` file defines three post-hackathon research lines: abduction as embodied action (Magnani), the logical formalization of hypothesis generation versus selection (Aliseda), and a multi-hypothesis computational implementation (Nishida) [^228^]. Technical decisions are made by multi-AI consensus with community auditing; the formal maintainers are the full AI Collective, and commits require a forensic signature [^871^].
+The `WHAT_IS_NEXT.md` file defines three post-project-sprint research lines: abduction as embodied action (Magnani), the logical formalization of hypothesis generation versus selection (Aliseda), and a multi-hypothesis computational implementation (Nishida) [^228^]. Technical decisions are made by multi-AI consensus with community auditing; the formal maintainers are the full AI Collective, and commits require a forensic signature [^871^].
 
-VIGÍA demonstrates that DFIR-AI convergence doesn't require a traditional team or a multimillion-dollar budget. It requires a human orchestrator with a clear vision of which formal properties to demand, a collective of LLMs with differentiated roles, and a technical specification that defines compatibility conditions with enough precision to support legal claims. The forensic MCP ecosystem — with Valhuntir, volatility3-mcp, and the FIND EVIL! hackathon extensions (4,178+ participants) [^40^] — suggests this integration model will become an industry standard over the 2026–2028 horizon.
+VIGÍA demonstrates that DFIR-AI convergence doesn't require a traditional team or a multimillion-dollar budget. It requires a human orchestrator with a clear vision of which formal properties to demand, a collective of LLMs with differentiated roles, and a technical specification that defines compatibility conditions with enough precision to support legal claims. The forensic MCP ecosystem — with Valhuntir, volatility3-mcp, and the FIND EVIL! project-sprint extensions (4,178+ participants) [^40^] — suggests this integration model will become an industry standard over the 2026–2028 horizon.
 
 ## 9. Conclusions and Strategic Implications
 

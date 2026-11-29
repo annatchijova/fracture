@@ -64,4 +64,4 @@ KNOWN LIMITATIONS
 - Prefetch not analyzed
 
 ---
-VIGIA v2.0 / Claude Code + MCP / SANS FIND EVIL Hackathon 2026
+VIGIA v2.0 / Claude Code + MCP / SANS FIND EVIL project-sprint 2026

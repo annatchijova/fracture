@@ -204,14 +204,14 @@
   "source_dataset": "XZ Utils Backdoor — CVE-2024-3094 Public Incident Record",
   "source_origin": "public_incident_report",
   "source_url": "https://openwall.com/lists/oss-security/2024/03/29/4",
-  "notes": "POST-HACKATHON — Linux corpus expansion. This case tests VIGÍA detection of supply chain attacks where the injection point is the distribution channel, not version-controlled source. Key semiotics: the tarball/git divergence is a PROVENANCE fracture, not a temporal one. The 26-month patience pattern is the clearest THIRDNESS signal.",
+  "notes": "POST-project-sprint — Linux corpus expansion. This case tests VIGÍA detection of supply chain attacks where the injection point is the distribution channel, not version-controlled source. Key semiotics: the tarball/git divergence is a PROVENANCE fracture, not a temporal one. The 26-month patience pattern is the clearest THIRDNESS signal.",
   "_consolidation": {
     "consolidated_at": "2026-06-26T00:00:00Z",
     "parser_version": "2.4",
     "schema_version": "1.1",
     "source_file": "VIGIA-LINUX-CORPUS.json",
     "source_origin": "public_incident_report",
-    "corpus_tag": "POST-HACKATHON"
+    "corpus_tag": "POST-project-sprint"
   },
   "schema_version": "1.1",
   "signals": [

@@ -97,7 +97,7 @@ PYTHONPATH=$(pwd) python3 -m pytest tests/ vigia/tests/ -q --no-cov --ignore=tes
 # Cierre
 rm vigia/sift/*.bak vigia/sift/_math_utils.py.bak 2>/dev/null   # opcional, tras verificar
 git add -A
-git commit -m "POST HACKATHON: fix B-047 — correlation groups unified to Dict[int, Set[int]] (shared helper + fail-loud guard)"
+git commit -m "POST project-sprint: fix B-047 — correlation groups unified to Dict[int, Set[int]] (shared helper + fail-loud guard)"
 ```
 
 Regla de decisión: si la suite completa da algo distinto de 205/6, restaurar

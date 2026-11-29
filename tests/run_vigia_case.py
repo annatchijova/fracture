@@ -8,7 +8,7 @@ Uso:
     python run_vigia_case.py cases/case_004_provenance_break.json
 
 Output: veredicto, confianza, fractures CAIE, report Daubert.
-SANS FIND EVIL Hackathon 2026
+SANS FIND EVIL project-sprint 2026
 """
 
 from __future__ import annotations
